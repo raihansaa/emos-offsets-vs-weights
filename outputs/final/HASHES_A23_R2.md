@@ -1,0 +1,42 @@
+## A23 hashes, round 2, written 2026-10-15 12:21 before `score-nl`
+
+| file | sha256 |
+|---|---|
+| `outputs/final/preds/nl4_cremad_hubert.csv` | `e88b72af9d7ddbc77c3ebc38255c9377ae7c450658d1975ae83b991de79b7a5d` |
+| `outputs/final/preds/nl4_cremad_hubert_selection.csv` | `b484e33ec3b3ae4c898696a3ce6665d618d598a99c7def8b9a59152992217506` |
+| `outputs/final/preds/nl4_cremad_wavlm.csv` | `b1a2c0a553713db6748166af13dfe91b26c43500331a482a74a2a1020ee5c60c` |
+| `outputs/final/preds/nl4_cremad_wavlm_selection.csv` | `5b7103e7b65a337a125fcd0ff8aa9bb13bad07fba88324475595cf3d74764514` |
+| `outputs/final/preds/nl4_ravdess_hubert.csv` | `2e7084db3dd43fe2ad15b22043eb59b4f428640f08af07e9205a664a2a633033` |
+| `outputs/final/preds/nl4_ravdess_hubert_selection.csv` | `3d2e0601910fea8bfd759ecf7a29e4fabf8c43c277a35638673ef53d297d9e3d` |
+| `outputs/final/preds/nl4_ravdess_wavlm.csv` | `417ee02c4f3994a4cf0cd672983da13cc80ebf17347936365c35d3cbf0ad7165` |
+| `outputs/final/preds/nl4_ravdess_wavlm_selection.csv` | `016b0e986bd5a1dd05eae64810394f403157593dfd37a255b5dd8876947d3854` |
+| `outputs/final/preds/nl4_voicemos_hubert.csv` | `1d7ea3951438589bd0d785ce8036cda78afbc60fb2b555915870d4d0ae9b5cb4` |
+| `outputs/final/preds/nl4_voicemos_hubert_selection.csv` | `cc8d7de314ddabe3714186dfb0baba9a949199d2bd644fc7752c354ae26f2964` |
+| `outputs/final/preds/nl4_voicemos_wavlm.csv` | `6165c8daac1f3e62d4d6f513b3e3a4da326f25f1d4397a76847b31a713271adf` |
+| `outputs/final/preds/nl4_voicemos_wavlm_selection.csv` | `6d40cb3d231bc281693a46b5f999e2262b9aa2b8b85bd9da1d10a506edd3d8f0` |
+| `outputs/tds/phase4/preds/cremad_hubert_linear.csv` | `187f6f549be2edf0a677d88edf94888426c0ae294eb3398b95508ab8425a6c9e` |
+| `outputs/tds/phase4/preds/cremad_hubert_nl.csv` | `95d052cddce2ad3e7452ccdcf64f66acdbaef870c8e3323ae03c7211bb7ff689` |
+| `outputs/tds/phase4/preds/cremad_wavlm_linear.csv` | `c8cf6af8a78f5957b40243e151d992176dc4409bf6559fe159e9cb4690f67814` |
+| `outputs/tds/phase4/preds/cremad_wavlm_nl.csv` | `60be34cce719801d7254f3f403fb28091e14feab34679f64de7e75864c917024` |
+| `outputs/tds/phase4/preds/ravdess_hubert_linear.csv` | `a7c5e60d9fa4a9ad2ab47d241e560f3f68f6bae877a65fd9ca8d56beca3ec6c3` |
+| `outputs/tds/phase4/preds/ravdess_hubert_nl.csv` | `deea17107211f1952284fcb88d25608648994550ca61939660031f940a845b59` |
+| `outputs/tds/phase4/preds/ravdess_wavlm_linear.csv` | `06031cd020071309d81531c37ebc5a7bd62828918895f2701f78097e951de331` |
+| `outputs/tds/phase4/preds/ravdess_wavlm_nl.csv` | `6e4da5f0ef1c8ef5032a98db0d8c203dd0f9f63682288ac1a5e2378fc13a2b3a` |
+| `outputs/tds/phase2/preds/wavlm_preds.csv` | `bd38c81e58f0c2e9c3dd99c2eeab67a716146242f2c7bd08148f6d4bc82f6dca` |
+| `outputs/tds/phase2/preds/hubert_preds.csv` | `90902c6c9503127db923e555b236c29d5ed9df588cde7cc786c273d5b00d0d04` |
+| `outputs/tds/phase2/linear_selected.csv` | `dce36ec92f98c94bfbcaa0f0d1b63c0f8e492dcb86ad384752e71068abd1344e` |
+| `outputs/tds/phase2/pipeline.json` | `4c09c3c8e321090c61833e5fd89f99665043f40c936add61f4c3de33717c87cb` |
+| `outputs/spl/probe_feats/eval_rows.csv` | `f4f388fcaff2ad8cab9ff2279157924c32f2e3424c4d9c99cc7921c755cd6443` |
+| `outputs/spl/probe_feats/train_rows.csv` | `74bf3c8248a6db8650d7ecc24883e8aed54733d39eb67a4dff38117b52242c50` |
+| `outputs/tds/phase4/feats/hubert_meta.json` | `d397b01b399a6f787a065ee27a06227839cf149e569b716e32a11615e162d278` |
+| `outputs/tds/phase4/feats/wavlm_meta.json` | `b63cd774c266e130c7b885f4b241d85b28a00ff18524d6e07aa617144d9418f7` |
+| `outputs/tds/frozen_feats/hubert_meta.json` | `b80e2a47959e1f71aceee97d516acdf5e59797257fc916c0856024b1190cc66b` |
+| `outputs/tds/frozen_feats/wavlm_meta.json` | `cdd1937fe012abc06a11954b3bdbfc0e1e12674a4b2deb8b065107db7b566b72` |
+| `src/tds_a23.py` | `7ecb4f28555b7c1fb540a74c4ef35b02fa7e7c0a1372d97b763ea3c1394b16e4` |
+| `src/tds_external.py` | `74d4ed2a78d9cc2265cb3b18380f74cfc46402f15bee26d8acd84659e75df299` |
+| `src/tds_phase1.py` | `2e53273308f486e8c0dace3d8ec487abd64cfd3e97b4c6c32365133e10fae391` |
+| `src/tds_phase2.py` | `db148e110ad1592f90005c8990d014c5895955cbdc1c2d40346894d61e93224b` |
+| `src/spl_probe.py` | `7319a4c546d93cd34232efdf4e2c243d8f1a5e69798b6596d10788a9d1eaa472` |
+| `src/spl_nlprobe.py` | `9e75609f19948defae706c06e5b2e8741649e9782193de0a3eaa73553fdada95` |
+| `src/spl_audit.py` | `d43cb78b44497efa4fca5697532ac34db9f8bb0ee7108f31c9769b8bb578e3ef` |
+| `src/train.py` | `2ed1a0e432a5d7eef030467518f375e6c68c24df06a85e2b62ce0347741c0788` |

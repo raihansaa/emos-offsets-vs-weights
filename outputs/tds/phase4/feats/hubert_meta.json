@@ -1,0 +1,36 @@
+{
+  "encoder": "hubert",
+  "checkpoint": "hubert-base-ls960",
+  "model_sha256": "411e8e7f967ba2a68bc6fba072e6374effc390225c7fdb75b8731edd95717e15",
+  "config_sha256": "56be398848bbd9cbc720172b0d45b2f01cac7652f2968f0f31f5faf9f2986acc",
+  "preprocessor": {
+    "do_normalize": true,
+    "feature_extractor_type": "Wav2Vec2FeatureExtractor",
+    "feature_size": 1,
+    "padding_side": "right",
+    "padding_value": 0,
+    "return_attention_mask": false,
+    "sampling_rate": 16000
+  },
+  "layers_stored": "hidden_states[0..12], then their uniform average",
+  "per_layer": "mean over frames, then population std over frames",
+  "input": "SV56-normalised, 16 kHz float32, whole clip, one utterance per pass",
+  "torch": "2.5.1+cu121",
+  "transformers": "5.14.1",
+  "corpora": {
+    "ravdess": {
+      "rows": 1440,
+      "rows_sha256": "a23cf6f38449c0a98584689a1dea9ce08d1a290057a639840820c5a74e8e7e3c",
+      "cache_sha256": "2b1b7f4556269fbd9238baffad6195a9db3ee71b87f2601c1518b2a453f7e5b0",
+      "cache_index_sha256": "a4628d6124a19c8404e593f920d2f29736b7c6f1bb0c5ed6d9f80fa27742c8d9",
+      "features_sha256": "bc481c990501d5f0ef35b03cd22661d10fdad7377111956cea62de03602673d1"
+    },
+    "cremad": {
+      "rows": 7438,
+      "rows_sha256": "8c2873fd0b0c09558647a3ccd6c135fdd57042c273f31cf805f787a4907bcca7",
+      "cache_sha256": "be35266cd77e2db4ebb7e2f9d1018bd35a7794aa5cbdd74cf27a191355917614",
+      "cache_index_sha256": "7ca267f06d19b7de347f8445a6ff325499ccd3593335895be3444ed006b5d748",
+      "features_sha256": "bb585a6f8fc6ade5fa6dd89ea991c9781aa71ba5fb9e5c22caa097b4eeee7ef8"
+    }
+  }
+}

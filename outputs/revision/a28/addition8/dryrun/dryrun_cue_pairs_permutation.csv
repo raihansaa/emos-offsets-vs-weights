@@ -1,0 +1,81 @@
+cue,feature,emotion_a,emotion_b,difference,permutations,at_least_as_extreme,p_two_sided,bonferroni,holm,opposite_signs_both_excluding_zero
+F0 mean,F0semitoneFrom27.5Hz_sma3nz_amean,Neutral,Angry,-0.03393074131434054,20000,4460,0.22303884805759713,False,False,True
+F0 variability,F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Neutral,Angry,-0.011651429825561313,20000,13420,0.67101644917754111,False,False,False
+alpha ratio,alphaRatioV_sma3nz_amean,Neutral,Angry,-0.01148677628349604,20000,13449,0.67246637668116593,False,False,False
+loudness 20-80th pct range,loudness_sma3_pctlrange0-2,Neutral,Angry,0.054704822123086826,20000,866,0.04334783260836958,False,False,False
+spectral flux,spectralFlux_sma3_amean,Neutral,Angry,0.029594859644421399,20000,5484,0.2742362881855907,False,False,False
+jitter,jitterLocal_sma3nz_amean,Neutral,Angry,0.0092609033418419341,20000,14687,0.73436328183590815,False,False,False
+shimmer,shimmerLocaldB_sma3nz_amean,Neutral,Angry,0.025087264005609164,20000,7201,0.36008199590020501,False,False,False
+HNR,HNRdBACF_sma3nz_amean,Neutral,Angry,-0.019830114149160513,20000,9342,0.46712664366781659,False,False,False
+F0 mean,F0semitoneFrom27.5Hz_sma3nz_amean,Neutral,Happy,-0.047937346239328604,20000,1646,0.082345882705864709,False,False,True
+F0 variability,F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Neutral,Happy,0.0067937513040977815,20000,16021,0.80105994700264982,False,False,False
+alpha ratio,alphaRatioV_sma3nz_amean,Neutral,Happy,-0.030547499817836977,20000,5207,0.26038698065096744,False,False,False
+loudness 20-80th pct range,loudness_sma3_pctlrange0-2,Neutral,Happy,0.012109498335578023,20000,13279,0.66396680165991695,False,False,False
+spectral flux,spectralFlux_sma3_amean,Neutral,Happy,-0.051140057231189015,20000,1227,0.061396930153492325,False,False,False
+jitter,jitterLocal_sma3nz_amean,Neutral,Happy,-0.015714403983963794,20000,11364,0.56822158892055397,False,False,False
+shimmer,shimmerLocaldB_sma3nz_amean,Neutral,Happy,0.0077833029472817311,20000,15510,0.77551122443877807,False,False,False
+HNR,HNRdBACF_sma3nz_amean,Neutral,Happy,-0.017200554897210427,20000,10518,0.52592370381480924,False,False,False
+F0 mean,F0semitoneFrom27.5Hz_sma3nz_amean,Neutral,Sad,0.023878162274491837,20000,7667,0.3833808309584521,False,False,False
+F0 variability,F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Neutral,Sad,-0.0062543661233846973,20000,16359,0.81795910204489775,False,False,True
+alpha ratio,alphaRatioV_sma3nz_amean,Neutral,Sad,0.015605445049021992,20000,11264,0.56322183890805455,False,False,False
+loudness 20-80th pct range,loudness_sma3_pctlrange0-2,Neutral,Sad,0.007438058650288959,20000,15656,0.78281085945702711,False,False,False
+spectral flux,spectralFlux_sma3_amean,Neutral,Sad,0.036439069916284803,20000,3547,0.17739113044347782,False,False,False
+jitter,jitterLocal_sma3nz_amean,Neutral,Sad,0.059096180707669366,20000,591,0.029598520073996302,False,False,False
+shimmer,shimmerLocaldB_sma3nz_amean,Neutral,Sad,0.040352399680216984,20000,2862,0.14314284285785711,False,False,False
+HNR,HNRdBACF_sma3nz_amean,Neutral,Sad,-0.0075805047866772772,20000,15545,0.7772611369431528,False,False,False
+F0 mean,F0semitoneFrom27.5Hz_sma3nz_amean,Neutral,Surprise,0.024593127395852874,20000,7332,0.36663166841657918,False,False,True
+F0 variability,F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Neutral,Surprise,0.0054872655342431305,20000,16817,0.84085795710214484,False,False,False
+alpha ratio,alphaRatioV_sma3nz_amean,Neutral,Surprise,0.0086756661964031423,20000,14888,0.7444127793610319,False,False,False
+loudness 20-80th pct range,loudness_sma3_pctlrange0-2,Neutral,Surprise,-0.0057337543629258254,20000,16608,0.83040847957602115,False,False,False
+spectral flux,spectralFlux_sma3_amean,Neutral,Surprise,0.034979502798223087,20000,3942,0.19714014299285035,False,False,False
+jitter,jitterLocal_sma3nz_amean,Neutral,Surprise,0.0534607845687868,20000,1062,0.053147342632868355,False,False,False
+shimmer,shimmerLocaldB_sma3nz_amean,Neutral,Surprise,0.051761116514543709,20000,1229,0.061496925153742311,False,False,False
+HNR,HNRdBACF_sma3nz_amean,Neutral,Surprise,-0.0088522129890723916,20000,14919,0.74596270186490676,False,False,False
+F0 mean,F0semitoneFrom27.5Hz_sma3nz_amean,Angry,Happy,-0.014006604924988064,20000,12504,0.62521873906304681,False,False,False
+F0 variability,F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Angry,Happy,0.018445181129659094,20000,10194,0.50972451377431127,False,False,False
+alpha ratio,alphaRatioV_sma3nz_amean,Angry,Happy,-0.019060723534340934,20000,10252,0.51262436878156092,False,False,False
+loudness 20-80th pct range,loudness_sma3_pctlrange0-2,Angry,Happy,-0.042595323787508799,20000,2769,0.13849307534623267,False,False,False
+spectral flux,spectralFlux_sma3_amean,Angry,Happy,-0.080734916875610407,20000,114,0.0057497125143742816,False,False,False
+jitter,jitterLocal_sma3nz_amean,Angry,Happy,-0.024975307325805728,20000,7656,0.38283085845707715,False,False,False
+shimmer,shimmerLocaldB_sma3nz_amean,Angry,Happy,-0.017303961058327433,20000,10779,0.53897305134743267,False,False,False
+HNR,HNRdBACF_sma3nz_amean,Angry,Happy,0.0026295592519500885,20000,18536,0.92680365981700918,False,False,False
+F0 mean,F0semitoneFrom27.5Hz_sma3nz_amean,Angry,Sad,0.057808903588832374,20000,902,0.045147742612869357,False,False,False
+F0 variability,F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Angry,Sad,0.005397063702176616,20000,16953,0.847657617119144,False,False,False
+alpha ratio,alphaRatioV_sma3nz_amean,Angry,Sad,0.027092221332518034,20000,6904,0.34523273836308183,False,False,False
+loudness 20-80th pct range,loudness_sma3_pctlrange0-2,Angry,Sad,-0.047266763472797867,20000,1984,0.099245037748112594,False,False,False
+spectral flux,spectralFlux_sma3_amean,Angry,Sad,0.0068442102718634032,20000,16247,0.81235938203089841,False,False,False
+jitter,jitterLocal_sma3nz_amean,Angry,Sad,0.049835277365827428,20000,1571,0.078596070196490175,False,False,False
+shimmer,shimmerLocaldB_sma3nz_amean,Angry,Sad,0.01526513567460782,20000,11896,0.5948202589870506,False,False,False
+HNR,HNRdBACF_sma3nz_amean,Angry,Sad,0.012249609362483238,20000,13329,0.66646667666616666,False,False,False
+F0 mean,F0semitoneFrom27.5Hz_sma3nz_amean,Angry,Surprise,0.058523868710193411,20000,872,0.043647817609119545,False,False,False
+F0 variability,F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Angry,Surprise,0.017138695359804446,20000,11028,0.55142242887855608,False,False,False
+alpha ratio,alphaRatioV_sma3nz_amean,Angry,Surprise,0.020162442479899182,20000,9573,0.47867606619669018,False,False,False
+loudness 20-80th pct range,loudness_sma3_pctlrange0-2,Angry,Surprise,-0.060438576486012655,20000,707,0.035398230088495575,False,False,False
+spectral flux,spectralFlux_sma3_amean,Angry,Surprise,0.0053846431538016881,20000,16991,0.84955752212389379,False,False,False
+jitter,jitterLocal_sma3nz_amean,Angry,Surprise,0.044199881226944862,20000,2414,0.12074396280185991,False,False,False
+shimmer,shimmerLocaldB_sma3nz_amean,Angry,Surprise,0.026673852508934538,20000,7081,0.35408229588520573,False,False,False
+HNR,HNRdBACF_sma3nz_amean,Angry,Surprise,0.010977901160088123,20000,14043,0.70216489175541219,False,False,False
+F0 mean,F0semitoneFrom27.5Hz_sma3nz_amean,Happy,Sad,0.071815508513820431,20000,219,0.010999450027498626,False,False,False
+F0 variability,F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Happy,Sad,-0.013048117427482478,20000,13036,0.65181740912954356,False,False,False
+alpha ratio,alphaRatioV_sma3nz_amean,Happy,Sad,0.046152944866858968,20000,2152,0.10764461776911155,False,False,True
+loudness 20-80th pct range,loudness_sma3_pctlrange0-2,Happy,Sad,-0.0046714396852890645,20000,17419,0.87095645217739115,False,False,True
+spectral flux,spectralFlux_sma3_amean,Happy,Sad,0.087579127147473818,20000,48,0.0024498775061246938,False,False,True
+jitter,jitterLocal_sma3nz_amean,Happy,Sad,0.074810584691633153,20000,162,0.0081495925203739807,False,False,False
+shimmer,shimmerLocaldB_sma3nz_amean,Happy,Sad,0.032569096732935253,20000,5102,0.25513724313784308,False,False,False
+HNR,HNRdBACF_sma3nz_amean,Happy,Sad,0.0096200501105331501,20000,14718,0.73591320433978302,False,False,False
+F0 mean,F0semitoneFrom27.5Hz_sma3nz_amean,Happy,Surprise,0.072530473635181475,20000,227,0.011399430028498575,False,False,False
+F0 variability,F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Happy,Surprise,-0.001306485769854651,20000,19255,0.96275186240687971,False,False,False
+alpha ratio,alphaRatioV_sma3nz_amean,Happy,Surprise,0.03922316601424012,20000,3363,0.16819159042047899,False,False,False
+loudness 20-80th pct range,loudness_sma3_pctlrange0-2,Happy,Surprise,-0.017843252698503849,20000,10748,0.53742312884355781,False,False,False
+spectral flux,spectralFlux_sma3_amean,Happy,Surprise,0.086119560029412096,20000,48,0.0024498775061246938,False,False,False
+jitter,jitterLocal_sma3nz_amean,Happy,Surprise,0.069175188552750594,20000,300,0.01504924753762312,False,False,False
+shimmer,shimmerLocaldB_sma3nz_amean,Happy,Surprise,0.043977813567261978,20000,2444,0.12224388780560971,False,False,False
+HNR,HNRdBACF_sma3nz_amean,Happy,Surprise,0.0083483419081380357,20000,15425,0.77126143692815363,False,False,False
+F0 mean,F0semitoneFrom27.5Hz_sma3nz_amean,Sad,Surprise,0.00071496512136103724,20000,19568,0.97840107994600267,False,False,False
+F0 variability,F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Sad,Surprise,0.011741631657627828,20000,13656,0.68281585920703969,False,False,False
+alpha ratio,alphaRatioV_sma3nz_amean,Sad,Surprise,-0.0069297788526188498,20000,16140,0.80700964951752407,False,False,False
+loudness 20-80th pct range,loudness_sma3_pctlrange0-2,Sad,Surprise,-0.013171813013214784,20000,12786,0.63931803409829513,False,False,False
+spectral flux,spectralFlux_sma3_amean,Sad,Surprise,-0.0014595671180617151,20000,19164,0.95820208989550526,False,False,True
+jitter,jitterLocal_sma3nz_amean,Sad,Surprise,-0.0056353961388825626,20000,16795,0.83975801209939505,False,False,True
+shimmer,shimmerLocaldB_sma3nz_amean,Sad,Surprise,0.01140871683432672,20000,13863,0.69316534173291333,False,False,False
+HNR,HNRdBACF_sma3nz_amean,Sad,Surprise,-0.0012717082023951144,20000,19295,0.96475176241187943,False,False,False

@@ -1,0 +1,34 @@
+{
+  "tools": {
+    "sv56demo_sha256": "9cedb2f0c892c75b5ec9d5e5a981e9b0545d7e1e6e6762334fec58008aa0da5c",
+    "batch_normRMSE.sh_sha256": "13b1b61199f40691537bc4ad919570628edfa63a635a0f2249b9fb117e20f71c",
+    "sub_normRMSE.sh_sha256": "b1eaf9c4d26b5afde75e947c2d5c31a03ae6ed70e86d4991652c83d24e82845a",
+    "sox": "sox:      SoX v14.4.2",
+    "command": "sv56demo -q -sf <native rate> -lev -26"
+  },
+  "corpora": {
+    "ravdess": {
+      "files": 1440,
+      "reduced_to_one_channel": [
+        "03-01-02-01-01-02-01",
+        "03-01-08-01-02-02-01",
+        "03-01-02-01-02-02-05",
+        "03-01-03-01-02-01-20",
+        "03-01-06-01-01-02-20"
+      ],
+      "left_out": [],
+      "destination": "work/tds_ext/sv56/ravdess"
+    },
+    "cremad": {
+      "files": 7438,
+      "reduced_to_one_channel": [],
+      "left_out": [
+        "1064_IEO_DIS_MD",
+        "1064_TIE_SAD_XX",
+        "1076_MTI_NEU_XX",
+        "1076_MTI_SAD_XX"
+      ],
+      "destination": "work/tds_ext/sv56/cremad"
+    }
+  }
+}

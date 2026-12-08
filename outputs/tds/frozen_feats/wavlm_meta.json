@@ -1,0 +1,33 @@
+{
+  "encoder": "wavlm",
+  "checkpoint": "wavlm-base-plus",
+  "model_sha256": "1a252e49ddf1897f1f07f0d73c2a7cca86a05b0ad8d0189a6edc0ad3e55f1ae6",
+  "config_sha256": "fea6df1c2700a3954fc07e70588aecc9055eeb28db2ff57151a2db0d19180ed4",
+  "preprocessor": {
+    "do_normalize": false,
+    "feature_extractor_type": "Wav2Vec2FeatureExtractor",
+    "feature_size": 1,
+    "padding_side": "right",
+    "padding_value": 0.0,
+    "return_attention_mask": true,
+    "sampling_rate": 16000
+  },
+  "feat_extract_norm": "group",
+  "layers_stored": "hidden_states[0..12], then their uniform average",
+  "per_layer": "mean over frames, then population std over frames",
+  "input": "cached 16 kHz float32 waveform, whole clip, one utterance per pass",
+  "rows": {
+    "train": 12746,
+    "eval": 2731
+  },
+  "rows_sha256": {
+    "train": "74bf3c8248a6db8650d7ecc24883e8aed54733d39eb67a4dff38117b52242c50",
+    "eval": "f4f388fcaff2ad8cab9ff2279157924c32f2e3424c4d9c99cc7921c755cd6443"
+  },
+  "features_sha256": {
+    "train": "63ddd8cd525a735a46da83e6ad7910af8b86bc982369e092445ec2ce74a4bd34",
+    "eval": "860528f8474862740fb9b1f39ccfdf7de4a12648bf37746bb34e1a1d6262e083"
+  },
+  "torch": "2.5.1+cu121",
+  "transformers": "5.14.1"
+}

@@ -1,0 +1,4 @@
+analysis,place,view,who,contrast,source,observed,boot_mean,boot_sd,lo95,hi95,frac_positive,valid_reps,asymmetry,gate_max_abs_diff,gate_valid_reps_equal,gate_pass
+A23,ravdess,"pooled, training intercept removed",wavlm,INT - U+E,outputs/final/results/r1_p1.csv:20,0.095849172537614685,0.09574247120287066,0.044562547444548961,0.014612749418040406,0.18676033046591364,0.99199999999999999,4000,1.1190935597260867,8.3266726846886741e-17,True,True
+A23,ravdess,"pooled, training intercept removed",hubert,INT - U+E,outputs/final/results/r1_p1.csv:21,0.13887701419559637,0.13723704517379498,0.040296316188013881,0.0683396766750093,0.22416634987057535,1,4000,1.2091374394459726,5.5511151231257827e-17,True,True
+A23,ravdess,"pooled, training intercept removed",encoder mean,INT - U+E,outputs/final/results/r1_p1.csv:22,0.11736309336660553,0.11648975818833282,0.038361819697422167,0.051349121916083817,0.19944397769920791,1,4000,1.2433865518017353,2.7755575615628914e-17,True,True

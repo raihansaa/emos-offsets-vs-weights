@@ -1,0 +1,14 @@
+corpus,fold,actors,clips,eligible_full_sample,eligible_min,eligible_median,replicates_dropped
+ravdess,0,4,240,6,1,6,0
+ravdess,1,4,240,7,1,7,0
+ravdess,2,4,240,6,2,6,0
+ravdess,3,4,240,7,1,7,0
+ravdess,4,4,240,7,2,7,0
+ravdess,5,4,240,6,2,6,0
+cremad,0,13,1054,6,6,6,0
+cremad,1,13,1065,6,6,6,0
+cremad,2,13,1065,6,6,6,0
+cremad,3,13,1063,6,6,6,0
+cremad,4,13,1059,6,6,6,0
+cremad,5,13,1057,6,6,6,0
+cremad,6,13,1064,6,6,6,0

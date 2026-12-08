@@ -1,0 +1,25 @@
+part,corpus,view,who,contrast,observed,lo95,hi95,frac_positive,valid_reps
+A25.3 fixed eligibility,ravdess,registered (eligibility per replicate),wavlm,INT - U+E,0.12197243346999215,0.03728318548265966,0.17197630839850553,0.99225,4000
+A25.3 fixed eligibility,ravdess,registered (eligibility per replicate),hubert,INT - U+E,0.1014373645296634,0.018947370730737927,0.1577951057554436,0.9915,4000
+A25.3 fixed eligibility,ravdess,registered (eligibility per replicate),encoder mean,INT - U+E,0.11170489899982777,0.042256589313247994,0.15105810895229266,0.9955,4000
+A25.3 fixed eligibility,ravdess,registered (eligibility per replicate),wavlm,T - U+E,0.11898878907637989,0.04128704163733542,0.16857878196651843,0.993,4000
+A25.3 fixed eligibility,ravdess,registered (eligibility per replicate),hubert,T - U+E,0.12073318523050981,0.03965053153263074,0.17132756579906774,0.99575,4000
+A25.3 fixed eligibility,ravdess,registered (eligibility per replicate),encoder mean,T - U+E,0.11986098715344484,0.05478595012163852,0.1560129944924692,0.9955,4000
+A25.3 fixed eligibility,ravdess,fixed eligibility (post-hoc sensitivity),wavlm,INT - U+E,0.12197243346999215,0.04018632472450406,0.1618430547108267,0.99775,4000
+A25.3 fixed eligibility,ravdess,fixed eligibility (post-hoc sensitivity),hubert,INT - U+E,0.1014373645296634,0.02669665653952383,0.15426512777626702,0.998,4000
+A25.3 fixed eligibility,ravdess,fixed eligibility (post-hoc sensitivity),encoder mean,INT - U+E,0.11170489899982777,0.045896529477908246,0.14378647750727114,0.9995,4000
+A25.3 fixed eligibility,ravdess,fixed eligibility (post-hoc sensitivity),wavlm,T - U+E,0.11898878907637989,0.047880210022169634,0.15900068330718625,0.999,4000
+A25.3 fixed eligibility,ravdess,fixed eligibility (post-hoc sensitivity),hubert,T - U+E,0.12073318523050981,0.04541628208802131,0.1713849614668523,0.99975,4000
+A25.3 fixed eligibility,ravdess,fixed eligibility (post-hoc sensitivity),encoder mean,T - U+E,0.11986098715344484,0.0581322369093953,0.1497486906321419,1.0,4000
+A25.3 fixed eligibility,cremad,registered (eligibility per replicate),wavlm,INT - U+E,0.16637072637336445,0.1438852207160189,0.18937486158191347,1.0,4000
+A25.3 fixed eligibility,cremad,registered (eligibility per replicate),hubert,INT - U+E,0.1664266163690887,0.14456248131475574,0.18742637343093388,1.0,4000
+A25.3 fixed eligibility,cremad,registered (eligibility per replicate),encoder mean,INT - U+E,0.16639867137122658,0.14588067691880868,0.1871367009372639,1.0,4000
+A25.3 fixed eligibility,cremad,registered (eligibility per replicate),wavlm,T - U+E,0.16873078647443915,0.1470065830915618,0.1910454830809999,1.0,4000
+A25.3 fixed eligibility,cremad,registered (eligibility per replicate),hubert,T - U+E,0.1668160735939523,0.14489526205214545,0.18835745712038096,1.0,4000
+A25.3 fixed eligibility,cremad,registered (eligibility per replicate),encoder mean,T - U+E,0.16777343003419573,0.14757494304514207,0.1882017562051001,1.0,4000
+A25.3 fixed eligibility,cremad,fixed eligibility (post-hoc sensitivity),wavlm,INT - U+E,0.16637072637336445,0.1438852207160189,0.18937486158191347,1.0,4000
+A25.3 fixed eligibility,cremad,fixed eligibility (post-hoc sensitivity),hubert,INT - U+E,0.1664266163690887,0.14456248131475574,0.18742637343093388,1.0,4000
+A25.3 fixed eligibility,cremad,fixed eligibility (post-hoc sensitivity),encoder mean,INT - U+E,0.16639867137122658,0.14588067691880868,0.1871367009372639,1.0,4000
+A25.3 fixed eligibility,cremad,fixed eligibility (post-hoc sensitivity),wavlm,T - U+E,0.16873078647443915,0.1470065830915618,0.1910454830809999,1.0,4000
+A25.3 fixed eligibility,cremad,fixed eligibility (post-hoc sensitivity),hubert,T - U+E,0.1668160735939523,0.14489526205214545,0.18835745712038096,1.0,4000
+A25.3 fixed eligibility,cremad,fixed eligibility (post-hoc sensitivity),encoder mean,T - U+E,0.16777343003419573,0.14757494304514207,0.1882017562051001,1.0,4000

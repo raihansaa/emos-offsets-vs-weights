@@ -1,0 +1,13 @@
+corpus,statistic,who,contrast,observed,lo95,hi95,frac_positive,valid_reps
+ravdess,sentence cells inside folds,wavlm,INT - U+E,0.12807953277280898,0.0009213379502594815,0.18670929929390576,0.97575,4000
+ravdess,sentence cells inside folds,hubert,INT - U+E,0.08982179360906863,-0.0368951293173085,0.1561731704975159,0.8985,4000
+ravdess,sentence cells inside folds,encoder mean,INT - U+E,0.1089506631909388,-0.005715313727025552,0.15966614217208172,0.96725,4000
+ravdess,"within emotion inside folds, same retained clips",wavlm,INT - U+E,0.11950874805560747,0.032756333290804455,0.17253145318931812,0.9915,4000
+ravdess,"within emotion inside folds, same retained clips",hubert,INT - U+E,0.10067707657044055,0.018529788512972892,0.15785047809635533,0.99175,4000
+ravdess,"within emotion inside folds, same retained clips",encoder mean,INT - U+E,0.11009291231302401,0.042529381913029636,0.15035572708704611,0.9955,4000
+cremad,sentence cells inside folds,wavlm,INT - U+E,0.09412904989885333,0.058778791966364125,0.13220347826838283,1.0,4000
+cremad,sentence cells inside folds,hubert,INT - U+E,0.10228920119232272,0.06317675040243008,0.13164825222744367,1.0,4000
+cremad,sentence cells inside folds,encoder mean,INT - U+E,0.09820912554558803,0.06529265069083943,0.12756594542046099,1.0,4000
+cremad,"within emotion inside folds, same retained clips",wavlm,INT - U+E,0.16432616001734046,0.1420078614824605,0.18713598804375348,1.0,4000
+cremad,"within emotion inside folds, same retained clips",hubert,INT - U+E,0.1647754518284697,0.14317368525176338,0.18542257075285923,1.0,4000
+cremad,"within emotion inside folds, same retained clips",encoder mean,INT - U+E,0.16455080592290508,0.1444615891171136,0.18504832188522016,1.0,4000

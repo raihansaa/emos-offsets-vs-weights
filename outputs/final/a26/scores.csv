@@ -1,0 +1,13 @@
+subset,encoder,model,R_target
+all systems,wavlm,U+E,0.35939586159762155
+all systems,wavlm,T,0.5693536379868991
+all systems,wavlm,INT,0.5671650891736248
+all systems,hubert,U+E,0.30657016643986373
+all systems,hubert,T,0.560460702737747
+all systems,hubert,INT,0.5603433919475032
+no sys012,wavlm,U+E,0.4542156317865347
+no sys012,wavlm,T,0.6858475653160759
+no sys012,wavlm,INT,0.6898896664976999
+no sys012,hubert,U+E,0.4665273766027753
+no sys012,hubert,T,0.6978071328688686
+no sys012,hubert,INT,0.7021108728261237

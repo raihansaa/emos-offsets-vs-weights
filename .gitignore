@@ -1,0 +1,45 @@
+# Data and the per-utterance or per-clip files the pipeline writes. None of them may be published here
+# (docs/DATA.md).
+
+# releases, corpora and caches
+/vmc2026-track2/
+/vmc2026_track2_eval_phase_distro/
+/eval_GT_labels.csv
+/external/
+/work/
+*.wav
+*.npy
+
+# row tables, labels, features and predictions
+/outputs/spl/
+/outputs/tds/phase1/preds/
+/outputs/tds/phase2/preds/
+/outputs/tds/phase3/labels/
+/outputs/tds/phase3/audit/*
+!/outputs/tds/phase3/audit/sv56_manifest.json
+/outputs/tds/phase4/preds/
+/outputs/tds/phase4/feats/*
+!/outputs/tds/phase4/feats/*_meta.json
+/outputs/tds/phase4/e2v/
+/outputs/tds/phase4_dryrun/*
+!/outputs/tds/phase4_dryrun/results/
+/outputs/final/preds/
+/outputs/final/a25/preds/
+/outputs/final/a25/feats/*_rows.csv
+/outputs/final/a26/preds/
+/outputs/final/a26/dev_rows.csv
+/outputs/final_dryrun/
+/outputs/revision/a28/preds/*.csv
+/outputs/revision/a28/smoke/
+/outputs/revision/a28/addition*/preds/*
+!/outputs/revision/a28/addition7/preds/recl2_*_selection.csv
+/outputs/revision/a28/addition*/feats/*_rows.csv
+/outputs/revision/a28/addition6/results/test_predictions.csv
+/outputs/revision/audit/
+
+# logs record local paths
+*.log
+!/outputs/revision/a28/addition6/gate.log
+
+__pycache__/
+*.pyc

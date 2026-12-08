@@ -1,0 +1,12 @@
+{
+  "wavlm": {
+    "layer": "L7",
+    "prescale": true,
+    "cv_r_target_ue": 0.3588524782151711
+  },
+  "hubert": {
+    "layer": "AVG",
+    "prescale": true,
+    "cv_r_target_ue": 0.3666840308503669
+  }
+}

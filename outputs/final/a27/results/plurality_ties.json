@@ -1,0 +1,9 @@
+{
+  "utterances": 2731,
+  "first-in-order agreement": 0.37275723178322956,
+  "ties at the top": 504,
+  "ties involving the target": 308,
+  "agreement counting every tied target as a hit": 0.44635664591724644,
+  "agreement counting every tie as a miss": 0.33357744415964846,
+  "tie rule": "numpy argmax over Neutral, Angry, Happy, Sad, Surprise: the first maximum wins"
+}

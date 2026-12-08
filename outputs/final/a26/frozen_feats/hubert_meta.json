@@ -1,0 +1,12 @@
+{
+  "encoder": "hubert",
+  "checkpoint": "hubert-base-ls960",
+  "model_sha256": "411e8e7f967ba2a68bc6fba072e6374effc390225c7fdb75b8731edd95717e15",
+  "rows": 2731,
+  "rows_sha256": "dda38f9d7e641e7dcd92700ebd937db0c0013b0704ed9fb27a4895468b02f6b8",
+  "features_sha256": "d21f3dac9e954fce02d40fcd26036b9d3b4a15befa8e801546c049a35b0adeeb",
+  "evaluation_rows_reextracted_max_abs_diff": 0.0,
+  "torch": "2.5.1+cu121",
+  "transformers": "5.14.1",
+  "device": "cuda"
+}

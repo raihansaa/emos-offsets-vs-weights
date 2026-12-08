@@ -1,0 +1,3 @@
+block,encoder,layer,prescale,C,U lambda_w,U lambda_delta,U+E lambda_w,U+E lambda_delta,T lambda_w,T lambda_delta,INT lambda_w,INT lambda_delta,seconds
+0.0,wavlm,L6,False,0.0001,100000,,100,inf,5,1,100,inf,113.64816188812256
+0.0,hubert,L6,False,0.0001,100000,,10,inf,50,10,10,inf,114.42356944084167

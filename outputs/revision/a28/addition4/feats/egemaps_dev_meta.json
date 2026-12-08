@@ -1,0 +1,14 @@
+{
+  "opensmile": "2.6.0",
+  "feature_set": "eGeMAPSv02",
+  "feature_level": "Functionals",
+  "names_sha256": "09a99dccd5995f20d3979302ad705c0d07d45c5a3e339f27d0cfd20e9893a3d5",
+  "input": "work/wav16k.npy via work/wav16k_index.csv, the SV56-normalized 16 kHz waveforms A26's features read; whole clips; one process_signal call per clip",
+  "rows": 2731,
+  "rows_file": "outputs/final/a26/dev_rows.csv",
+  "rows_sha256": "dda38f9d7e641e7dcd92700ebd937db0c0013b0704ed9fb27a4895468b02f6b8",
+  "features_sha256": "0a803181c79954a5a52799b75910ec8b1d6b1759cdb0d94ad7f1084522ed1ee0",
+  "no_voiced_frames": [],
+  "evaluation_clips_reextracted": 5,
+  "predictions_sha256": "1fdac525c7ef75eb8e53727531f3c7acdbc7cde58c761aa2414cdb7e4f384ce8"
+}

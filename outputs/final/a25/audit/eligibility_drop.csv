@@ -1,0 +1,3 @@
+corpus,eligible_cells,replicates,share_of_replicates_dropping_any_cell,mean_cells_dropped_per_replicate,max_cells_dropped_in_a_replicate,share_of_eligible_cell_draws_dropped
+ravdess,39,4000,0.67225,1.5175,11,0.03891025641025641
+cremad,42,4000,0.0,0.0,0,0.0

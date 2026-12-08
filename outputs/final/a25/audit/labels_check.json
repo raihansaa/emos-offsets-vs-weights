@@ -1,0 +1,61 @@
+{
+  "voicemos": {
+    "training_rows": 12746,
+    "share_rates_sum_above_one": 0.7498823160207124,
+    "mean_rate": {
+      "Neutral": 0.4129,
+      "Angry": 0.2033,
+      "Happy": 0.1926,
+      "Sad": 0.1973,
+      "Surprise": 0.1952
+    },
+    "constant_category_cases": [],
+    "max_abs_diff_recomputed": 5.551115123125783e-17
+  },
+  "ravdess": {
+    "clips": 1440,
+    "categories": [
+      "neutral",
+      "calm",
+      "happy",
+      "sad",
+      "angry",
+      "fearful",
+      "disgust",
+      "surprised",
+      "none of these"
+    ],
+    "response_share_total": {
+      "neutral": 0.1694,
+      "calm": 0.1197,
+      "happy": 0.0721,
+      "sad": 0.1047,
+      "angry": 0.1381,
+      "fearful": 0.1227,
+      "disgust": 0.0947,
+      "surprised": 0.1347,
+      "none of these": 0.0439
+    },
+    "categories_without_weight_in_a_training_set": 0
+  },
+  "cremad": {
+    "clips": 7427,
+    "categories": [
+      "neutral",
+      "happy",
+      "sad",
+      "angry",
+      "fearful",
+      "disgust"
+    ],
+    "response_share_total": {
+      "neutral": 0.4386,
+      "happy": 0.068,
+      "sad": 0.1003,
+      "angry": 0.1429,
+      "fearful": 0.1207,
+      "disgust": 0.1294
+    },
+    "categories_without_weight_in_a_training_set": 0
+  }
+}

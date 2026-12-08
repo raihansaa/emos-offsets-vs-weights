@@ -1,0 +1,9 @@
+encoder,model,lambda_w,lambda_delta,cv_r_target,note
+wavlm,U,1.0,,0.33186483305653863,grid edge
+wavlm,U+E,10000.0,inf,0.3588524782151711,
+wavlm,T,50.0,10.0,0.6517244244299418,
+wavlm,INT,1000.0,10.0,0.6529814005558265,
+hubert,U,10000.0,,0.3553483174809955,
+hubert,U+E,5000000.0,inf,0.3666840308503669,grid edge
+hubert,T,5.0,1.0,0.6619119793358166,grid edge
+hubert,INT,500.0,1.0,0.6625354399481951,lambda_delta edge

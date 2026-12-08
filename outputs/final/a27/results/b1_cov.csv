@@ -1,0 +1,7 @@
+partition,subset,systems,utterances,n_Neutral,n_Angry,n_Happy,n_Sad,n_Surprise,eligible emotions
+evaluation,all unseen systems,"sys001, sys002, sys008, sys010",1601,382,300,319,300,300,"Neutral, Angry, Happy, Sad, Surprise"
+evaluation,sys010 alone,sys010,1500,300,300,300,300,300,"Neutral, Angry, Happy, Sad, Surprise"
+evaluation,other unseen systems,"sys001, sys002, sys008",101,82,0,19,0,0,Neutral
+development,all unseen systems,"sys001, sys002, sys008, sys012",1607,390,300,317,300,300,"Neutral, Angry, Happy, Sad, Surprise"
+development,sys012 alone,sys012,1500,300,300,300,300,300,"Neutral, Angry, Happy, Sad, Surprise"
+development,other unseen systems,"sys001, sys002, sys008",107,90,0,17,0,0,Neutral

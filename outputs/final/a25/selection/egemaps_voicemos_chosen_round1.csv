@@ -1,0 +1,5 @@
+corpus,round,outer_fold,model,lambda_w,lambda_delta,inner_r_target,edges
+voicemos,1,all,U,100.0,,0.2615145152554248,
+voicemos,1,all,U+E,50.0,inf,0.26465442133241635,
+voicemos,1,all,T,500.0,100.0,0.40295103246722064,
+voicemos,1,all,INT,500.0,100.0,0.40295103246722064,

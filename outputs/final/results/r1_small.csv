@@ -1,0 +1,1426 @@
+draw,encoder,view,quantity,value
+0,wavlm,fold-wise,U,0.12675857372220048
+0,wavlm,pooled,U,0.11771047259277147
+0,wavlm,scale ratio,U,0.18033835702917875
+0,wavlm,fold-wise,U+E,0.26284334683587435
+0,wavlm,pooled,U+E,0.2672541398707067
+0,wavlm,scale ratio,U+E,0.25233263753923024
+0,wavlm,fold-wise,T,0.3276878032834792
+0,wavlm,pooled,T,0.28209645917674714
+0,wavlm,scale ratio,T,0.2376136887178066
+0,wavlm,fold-wise,INT,0.3269618488358289
+0,wavlm,pooled,INT,0.27801323796021987
+0,wavlm,scale ratio,INT,0.23859319254664307
+0,wavlm,fold-wise,INT - U+E,0.06411850199995457
+0,wavlm,pooled,INT - U+E,0.010759098089513164
+0,wavlm,fold-wise,T - U+E,0.06484445644760484
+0,wavlm,pooled,T - U+E,0.014842319306040463
+0,wavlm,fold-wise,INT - T,-0.000725954447650261
+0,wavlm,pooled,INT - T,-0.004083221216527298
+0,wavlm,T alpha,max,100000.0
+0,hubert,fold-wise,U,0.11918880759176385
+0,hubert,pooled,U,0.11596041559032273
+0,hubert,scale ratio,U,0.2745383769893257
+0,hubert,fold-wise,U+E,0.23346846511494554
+0,hubert,pooled,U+E,0.24787435098205088
+0,hubert,scale ratio,U+E,0.26477166177661104
+0,hubert,fold-wise,T,0.31277647336509035
+0,hubert,pooled,T,0.11414864747119961
+0,hubert,scale ratio,T,0.5481497358302947
+0,hubert,fold-wise,INT,0.3053126491366211
+0,hubert,pooled,INT,0.08812809755082578
+0,hubert,scale ratio,INT,0.47103698701299634
+0,hubert,fold-wise,INT - U+E,0.07184418402167554
+0,hubert,pooled,INT - U+E,-0.15974625343122514
+0,hubert,fold-wise,T - U+E,0.07930800825014485
+0,hubert,pooled,T - U+E,-0.13372570351085125
+0,hubert,fold-wise,INT - T,-0.007463824228469297
+0,hubert,pooled,INT - T,-0.026020549920373854
+0,hubert,T alpha,max,1000000.0
+0,encoder mean,fold-wise,U,0.12297369065698216
+0,encoder mean,pooled,U,0.1168354440915471
+0,encoder mean,scale ratio,U,0.22743836700925224
+0,encoder mean,fold-wise,U+E,0.24815590597540993
+0,encoder mean,pooled,U+E,0.2575642454263788
+0,encoder mean,scale ratio,U+E,0.2585521496579206
+0,encoder mean,fold-wise,T,0.32023213832428477
+0,encoder mean,pooled,T,0.19812255332397338
+0,encoder mean,scale ratio,T,0.39288171227405067
+0,encoder mean,fold-wise,INT,0.316137248986225
+0,encoder mean,pooled,INT,0.18307066775552283
+0,encoder mean,scale ratio,INT,0.3548150897798197
+0,encoder mean,fold-wise,INT - U+E,0.06798134301081506
+0,encoder mean,pooled,INT - U+E,-0.07449357767085599
+0,encoder mean,fold-wise,T - U+E,0.07207623234887484
+0,encoder mean,pooled,T - U+E,-0.059441692102405394
+0,encoder mean,fold-wise,INT - T,-0.004094889338059779
+0,encoder mean,pooled,INT - T,-0.015051885568450576
+0,encoder mean,T alpha,max,550000.0
+1,wavlm,fold-wise,U,0.1638882544637928
+1,wavlm,pooled,U,0.15493249771528095
+1,wavlm,scale ratio,U,0.24894880853376336
+1,wavlm,fold-wise,U+E,0.3026803337202362
+1,wavlm,pooled,U+E,0.30640804745047173
+1,wavlm,scale ratio,U+E,0.23833721590175086
+1,wavlm,fold-wise,T,0.35233452966656564
+1,wavlm,pooled,T,0.3076865707307106
+1,wavlm,scale ratio,T,0.3081509093993989
+1,wavlm,fold-wise,INT,0.32511839995423136
+1,wavlm,pooled,INT,0.26506165164638446
+1,wavlm,scale ratio,INT,0.28289238449875087
+1,wavlm,fold-wise,INT - U+E,0.022438066233995104
+1,wavlm,pooled,INT - U+E,-0.04134639580408723
+1,wavlm,fold-wise,T - U+E,0.04965419594632934
+1,wavlm,pooled,T - U+E,0.001278523280238875
+1,wavlm,fold-wise,INT - T,-0.027216129712334242
+1,wavlm,pooled,INT - T,-0.042624919084326106
+1,wavlm,T alpha,max,1000.0
+1,hubert,fold-wise,U,0.2264949694339625
+1,hubert,pooled,U,0.22659993514576313
+1,hubert,scale ratio,U,0.2377901890073636
+1,hubert,fold-wise,U+E,0.297235466114972
+1,hubert,pooled,U+E,0.30487138064870617
+1,hubert,scale ratio,U+E,0.2503676398970354
+1,hubert,fold-wise,T,0.3439553953204668
+1,hubert,pooled,T,0.24514812017139667
+1,hubert,scale ratio,T,0.28947578496383114
+1,hubert,fold-wise,INT,0.3295623878680672
+1,hubert,pooled,INT,0.26256625789732346
+1,hubert,scale ratio,INT,0.2763741580871626
+1,hubert,fold-wise,INT - U+E,0.03232692175309521
+1,hubert,pooled,INT - U+E,-0.0423051227513827
+1,hubert,fold-wise,T - U+E,0.04671992920549487
+1,hubert,pooled,T - U+E,-0.05972326047730949
+1,hubert,fold-wise,INT - T,-0.01439300745239966
+1,hubert,pooled,INT - T,0.017418137725926795
+1,hubert,T alpha,max,1000000.0
+1,encoder mean,fold-wise,U,0.19519161194887763
+1,encoder mean,pooled,U,0.19076621643052205
+1,encoder mean,scale ratio,U,0.24336949877056346
+1,encoder mean,fold-wise,U+E,0.29995789991760413
+1,encoder mean,pooled,U+E,0.30563971404958895
+1,encoder mean,scale ratio,U+E,0.24435242789939315
+1,encoder mean,fold-wise,T,0.34814496249351623
+1,encoder mean,pooled,T,0.2764173454510536
+1,encoder mean,scale ratio,T,0.298813347181615
+1,encoder mean,fold-wise,INT,0.3273403939111493
+1,encoder mean,pooled,INT,0.263813954771854
+1,encoder mean,scale ratio,INT,0.27963327129295673
+1,encoder mean,fold-wise,INT - U+E,0.027382493993545157
+1,encoder mean,pooled,INT - U+E,-0.041825759277734964
+1,encoder mean,fold-wise,T - U+E,0.048187062575912105
+1,encoder mean,pooled,T - U+E,-0.029222368598535307
+1,encoder mean,fold-wise,INT - T,-0.020804568582366952
+1,encoder mean,pooled,INT - T,-0.012603390679199656
+1,encoder mean,T alpha,max,500500.0
+2,wavlm,fold-wise,U,0.12468914864671025
+2,wavlm,pooled,U,0.12190448985829415
+2,wavlm,scale ratio,U,0.21848192625217014
+2,wavlm,fold-wise,U+E,0.2897144070295607
+2,wavlm,pooled,U+E,0.2873390386121251
+2,wavlm,scale ratio,U+E,0.18333731097838163
+2,wavlm,fold-wise,T,0.36347044425530833
+2,wavlm,pooled,T,0.12066981355021274
+2,wavlm,scale ratio,T,0.5301541152236838
+2,wavlm,fold-wise,INT,0.36188065608812553
+2,wavlm,pooled,INT,0.13210508935928147
+2,wavlm,scale ratio,INT,0.4078001581323735
+2,wavlm,fold-wise,INT - U+E,0.07216624905856482
+2,wavlm,pooled,INT - U+E,-0.1552339492528437
+2,wavlm,fold-wise,T - U+E,0.07375603722574768
+2,wavlm,pooled,T - U+E,-0.1666692250619124
+2,wavlm,fold-wise,INT - T,-0.001589788167182858
+2,wavlm,pooled,INT - T,0.01143527580906873
+2,wavlm,T alpha,max,1000000.0
+2,hubert,fold-wise,U,0.12522058347835813
+2,hubert,pooled,U,0.11519912844469726
+2,hubert,scale ratio,U,0.27614486243017256
+2,hubert,fold-wise,U+E,0.3424209081810303
+2,hubert,pooled,U+E,0.31992172426883886
+2,hubert,scale ratio,U+E,0.23839416944649464
+2,hubert,fold-wise,T,0.3878251942004874
+2,hubert,pooled,T,0.04395361751441417
+2,hubert,scale ratio,T,1.035928296991424
+2,hubert,fold-wise,INT,0.35654355607333293
+2,hubert,pooled,INT,0.12648899157350943
+2,hubert,scale ratio,INT,0.31044497370953866
+2,hubert,fold-wise,INT - U+E,0.01412264789230254
+2,hubert,pooled,INT - U+E,-0.19343273269532943
+2,hubert,fold-wise,T - U+E,0.045404286019457035
+2,hubert,pooled,T - U+E,-0.2759681067544247
+2,hubert,fold-wise,INT - T,-0.0312816381271545
+2,hubert,pooled,INT - T,0.08253537405909524
+2,hubert,T alpha,max,1000000.0
+2,encoder mean,fold-wise,U,0.1249548660625342
+2,encoder mean,pooled,U,0.11855180915149571
+2,encoder mean,scale ratio,U,0.24731339434117133
+2,encoder mean,fold-wise,U+E,0.31606765760529554
+2,encoder mean,pooled,U+E,0.303630381440482
+2,encoder mean,scale ratio,U+E,0.21086574021243815
+2,encoder mean,fold-wise,T,0.37564781922789786
+2,encoder mean,pooled,T,0.08231171553231345
+2,encoder mean,scale ratio,T,0.783041206107554
+2,encoder mean,fold-wise,INT,0.35921210608072923
+2,encoder mean,pooled,INT,0.12929704046639545
+2,encoder mean,scale ratio,INT,0.3591225659209561
+2,encoder mean,fold-wise,INT - U+E,0.04314444847543368
+2,encoder mean,pooled,INT - U+E,-0.17433334097408656
+2,encoder mean,fold-wise,T - U+E,0.05958016162260236
+2,encoder mean,pooled,T - U+E,-0.22131866590816854
+2,encoder mean,fold-wise,INT - T,-0.01643571314716868
+2,encoder mean,pooled,INT - T,0.04698532493408199
+2,encoder mean,T alpha,max,1000000.0
+3,wavlm,fold-wise,U,0.13443331211824447
+3,wavlm,pooled,U,0.16152483665456943
+3,wavlm,scale ratio,U,0.24787059985808166
+3,wavlm,fold-wise,U+E,0.29400256848926326
+3,wavlm,pooled,U+E,0.29639705059458654
+3,wavlm,scale ratio,U+E,0.23395059231481483
+3,wavlm,fold-wise,T,0.3621541001879666
+3,wavlm,pooled,T,0.325538713744165
+3,wavlm,scale ratio,T,0.2473759550464782
+3,wavlm,fold-wise,INT,0.34260698020304164
+3,wavlm,pooled,INT,0.3357394614817963
+3,wavlm,scale ratio,INT,0.19392688221980972
+3,wavlm,fold-wise,INT - U+E,0.04860441171377838
+3,wavlm,pooled,INT - U+E,0.039342410887209724
+3,wavlm,fold-wise,T - U+E,0.06815153169870333
+3,wavlm,pooled,T - U+E,0.02914166314957846
+3,wavlm,fold-wise,INT - T,-0.019547119984924966
+3,wavlm,pooled,INT - T,0.010200747737631266
+3,wavlm,T alpha,max,1000.0
+3,hubert,fold-wise,U,0.19030013798096604
+3,hubert,pooled,U,0.1945421640047782
+3,hubert,scale ratio,U,0.183517819874479
+3,hubert,fold-wise,U+E,0.2964186146533852
+3,hubert,pooled,U+E,0.2709738177486615
+3,hubert,scale ratio,U+E,0.30797067064967293
+3,hubert,fold-wise,T,0.3096714584352583
+3,hubert,pooled,T,0.17018200585048704
+3,hubert,scale ratio,T,0.3935609161398769
+3,hubert,fold-wise,INT,0.3327121453497515
+3,hubert,pooled,INT,0.27634748868529846
+3,hubert,scale ratio,INT,0.31325600987732216
+3,hubert,fold-wise,INT - U+E,0.03629353069636626
+3,hubert,pooled,INT - U+E,0.005373670936636971
+3,hubert,fold-wise,T - U+E,0.013252843781873067
+3,hubert,pooled,T - U+E,-0.10079181189817447
+3,hubert,fold-wise,INT - T,0.02304068691449319
+3,hubert,pooled,INT - T,0.10616548283481146
+3,hubert,T alpha,max,100000.0
+3,encoder mean,fold-wise,U,0.16236672504960525
+3,encoder mean,pooled,U,0.1780335003296738
+3,encoder mean,scale ratio,U,0.21569420986628032
+3,encoder mean,fold-wise,U+E,0.29521059157132423
+3,encoder mean,pooled,U+E,0.28368543417162406
+3,encoder mean,scale ratio,U+E,0.27096063148224386
+3,encoder mean,fold-wise,T,0.33591277931161245
+3,encoder mean,pooled,T,0.247860359797326
+3,encoder mean,scale ratio,T,0.32046843559317756
+3,encoder mean,fold-wise,INT,0.3376595627763966
+3,encoder mean,pooled,INT,0.30604347508354734
+3,encoder mean,scale ratio,INT,0.2535914460485659
+3,encoder mean,fold-wise,INT - U+E,0.04244897120507232
+3,encoder mean,pooled,INT - U+E,0.02235804091192335
+3,encoder mean,fold-wise,T - U+E,0.0407021877402882
+3,encoder mean,pooled,T - U+E,-0.03582507437429801
+3,encoder mean,fold-wise,INT - T,0.0017467834647841123
+3,encoder mean,pooled,INT - T,0.05818311528622137
+3,encoder mean,T alpha,max,50500.0
+4,wavlm,fold-wise,U,0.11010374393235922
+4,wavlm,pooled,U,0.09288602648201634
+4,wavlm,scale ratio,U,0.303993076689192
+4,wavlm,fold-wise,U+E,0.2358919389376828
+4,wavlm,pooled,U+E,0.22926098923949925
+4,wavlm,scale ratio,U+E,0.3044547597950733
+4,wavlm,fold-wise,T,0.3839300976788142
+4,wavlm,pooled,T,0.017449220464561006
+4,wavlm,scale ratio,T,2.672778396038182
+4,wavlm,fold-wise,INT,0.3820411629632756
+4,wavlm,pooled,INT,-0.06592396864938466
+4,wavlm,scale ratio,INT,5.8385438061673955
+4,wavlm,fold-wise,INT - U+E,0.1461492240255928
+4,wavlm,pooled,INT - U+E,-0.29518495788888394
+4,wavlm,fold-wise,T - U+E,0.14803815874113135
+4,wavlm,pooled,T - U+E,-0.21181176877493826
+4,wavlm,fold-wise,INT - T,-0.001888934715538579
+4,wavlm,pooled,INT - T,-0.08337318911394566
+4,wavlm,T alpha,max,1000000.0
+4,hubert,fold-wise,U,0.14107916654029531
+4,hubert,pooled,U,0.1279884730304587
+4,hubert,scale ratio,U,0.30144877743751575
+4,hubert,fold-wise,U+E,0.26158725258988647
+4,hubert,pooled,U+E,0.2590180555212278
+4,hubert,scale ratio,U+E,0.18461378492110303
+4,hubert,fold-wise,T,0.34366608612293376
+4,hubert,pooled,T,0.1924959749810473
+4,hubert,scale ratio,T,0.304735067339455
+4,hubert,fold-wise,INT,0.321708640170695
+4,hubert,pooled,INT,0.24638595938803223
+4,hubert,scale ratio,INT,0.2773885587930025
+4,hubert,fold-wise,INT - U+E,0.06012138758080856
+4,hubert,pooled,INT - U+E,-0.01263209613319556
+4,hubert,fold-wise,T - U+E,0.08207883353304732
+4,hubert,pooled,T - U+E,-0.0665220805401805
+4,hubert,fold-wise,INT - T,-0.021957445952238742
+4,hubert,pooled,INT - T,0.05388998440698495
+4,hubert,T alpha,max,100000.0
+4,encoder mean,fold-wise,U,0.12559145523632725
+4,encoder mean,pooled,U,0.11043724975623753
+4,encoder mean,scale ratio,U,0.30272092706335385
+4,encoder mean,fold-wise,U+E,0.24873959576378463
+4,encoder mean,pooled,U+E,0.24413952238036352
+4,encoder mean,scale ratio,U+E,0.24453427235808817
+4,encoder mean,fold-wise,T,0.363798091900874
+4,encoder mean,pooled,T,0.10497259772280416
+4,encoder mean,scale ratio,T,1.4887567316888184
+4,encoder mean,fold-wise,INT,0.3518749015669853
+4,encoder mean,pooled,INT,0.09023099536932379
+4,encoder mean,scale ratio,INT,3.057966182480199
+4,encoder mean,fold-wise,INT - U+E,0.10313530580320068
+4,encoder mean,pooled,INT - U+E,-0.15390852701103974
+4,encoder mean,fold-wise,T - U+E,0.11505849613708934
+4,encoder mean,pooled,T - U+E,-0.13916692465755937
+4,encoder mean,fold-wise,INT - T,-0.01192319033388866
+4,encoder mean,pooled,INT - T,-0.014741602353480356
+4,encoder mean,T alpha,max,550000.0
+5,wavlm,fold-wise,U,0.09680838751598798
+5,wavlm,pooled,U,0.08668521721139895
+5,wavlm,scale ratio,U,0.24268494946424865
+5,wavlm,fold-wise,U+E,0.25911760807250167
+5,wavlm,pooled,U+E,0.2423509195658465
+5,wavlm,scale ratio,U+E,0.23707682819504852
+5,wavlm,fold-wise,T,0.3401977080432545
+5,wavlm,pooled,T,0.08306631291608435
+5,wavlm,scale ratio,T,0.6430463711087714
+5,wavlm,fold-wise,INT,0.3354607740704767
+5,wavlm,pooled,INT,0.2149266504548051
+5,wavlm,scale ratio,INT,0.3382011082145163
+5,wavlm,fold-wise,INT - U+E,0.07634316599797503
+5,wavlm,pooled,INT - U+E,-0.02742426911104136
+5,wavlm,fold-wise,T - U+E,0.08108009997075286
+5,wavlm,pooled,T - U+E,-0.15928460664976213
+5,wavlm,fold-wise,INT - T,-0.0047369339727778344
+5,wavlm,pooled,INT - T,0.13186033753872076
+5,wavlm,T alpha,max,1000000.0
+5,hubert,fold-wise,U,0.10214757968231802
+5,hubert,pooled,U,0.10028816314637844
+5,hubert,scale ratio,U,0.22397657521246825
+5,hubert,fold-wise,U+E,0.2918005550337915
+5,hubert,pooled,U+E,0.2841179579157312
+5,hubert,scale ratio,U+E,0.26624591414591153
+5,hubert,fold-wise,T,0.2914577923174333
+5,hubert,pooled,T,0.15224093786263404
+5,hubert,scale ratio,T,0.3739326546465406
+5,hubert,fold-wise,INT,0.2968926084513155
+5,hubert,pooled,INT,0.2923557842998198
+5,hubert,scale ratio,INT,0.2669654636600193
+5,hubert,fold-wise,INT - U+E,0.00509205341752406
+5,hubert,pooled,INT - U+E,0.008237826384088646
+5,hubert,fold-wise,T - U+E,-0.0003427627163581648
+5,hubert,pooled,T - U+E,-0.1318770200530971
+5,hubert,fold-wise,INT - T,0.0054348161338822224
+5,hubert,pooled,INT - T,0.14011484643718575
+5,hubert,T alpha,max,1000000.0
+5,encoder mean,fold-wise,U,0.099477983599153
+5,encoder mean,pooled,U,0.09348669017888869
+5,encoder mean,scale ratio,U,0.23333076233835845
+5,encoder mean,fold-wise,U+E,0.2754590815531466
+5,encoder mean,pooled,U+E,0.26323443874078883
+5,encoder mean,scale ratio,U+E,0.25166137117048004
+5,encoder mean,fold-wise,T,0.3158277501803439
+5,encoder mean,pooled,T,0.1176536253893592
+5,encoder mean,scale ratio,T,0.508489512877656
+5,encoder mean,fold-wise,INT,0.3161766912608961
+5,encoder mean,pooled,INT,0.25364121737731243
+5,encoder mean,scale ratio,INT,0.3025832859372678
+5,encoder mean,fold-wise,INT - U+E,0.04071760970774954
+5,encoder mean,pooled,INT - U+E,-0.009593221363476357
+5,encoder mean,fold-wise,T - U+E,0.040368668627197346
+5,encoder mean,pooled,T - U+E,-0.1455808133514296
+5,encoder mean,fold-wise,INT - T,0.000348941080552194
+5,encoder mean,pooled,INT - T,0.13598759198795324
+5,encoder mean,T alpha,max,1000000.0
+6,wavlm,fold-wise,U,0.1128056166958829
+6,wavlm,pooled,U,0.09865060892526445
+6,wavlm,scale ratio,U,0.20302958585953804
+6,wavlm,fold-wise,U+E,0.2762006206214533
+6,wavlm,pooled,U+E,0.2718868434061322
+6,wavlm,scale ratio,U+E,0.25045679971298956
+6,wavlm,fold-wise,T,0.42484641002619905
+6,wavlm,pooled,T,0.16232763479919485
+6,wavlm,scale ratio,T,0.38727773507673025
+6,wavlm,fold-wise,INT,0.42873669477407234
+6,wavlm,pooled,INT,0.2266710957686282
+6,wavlm,scale ratio,INT,0.33058309626881344
+6,wavlm,fold-wise,INT - U+E,0.15253607415261905
+6,wavlm,pooled,INT - U+E,-0.04521574763750396
+6,wavlm,fold-wise,T - U+E,0.1486457894047458
+6,wavlm,pooled,T - U+E,-0.10955920860693735
+6,wavlm,fold-wise,INT - T,0.003890284747873262
+6,wavlm,pooled,INT - T,0.06434346096943339
+6,wavlm,T alpha,max,1000000.0
+6,hubert,fold-wise,U,0.14357785440564227
+6,hubert,pooled,U,0.1483462358533345
+6,hubert,scale ratio,U,0.2703685406599349
+6,hubert,fold-wise,U+E,0.27489610759702526
+6,hubert,pooled,U+E,0.2768859984728316
+6,hubert,scale ratio,U+E,0.25951896316419054
+6,hubert,fold-wise,T,0.3809493752197917
+6,hubert,pooled,T,0.2109195981327712
+6,hubert,scale ratio,T,0.33120124199916745
+6,hubert,fold-wise,INT,0.37273888458151627
+6,hubert,pooled,INT,0.25334383235742347
+6,hubert,scale ratio,INT,0.3104369816739296
+6,hubert,fold-wise,INT - U+E,0.09784277698449105
+6,hubert,pooled,INT - U+E,-0.023542166115408117
+6,hubert,fold-wise,T - U+E,0.10605326762276655
+6,hubert,pooled,T - U+E,-0.06596640034006039
+6,hubert,fold-wise,INT - T,-0.008210490638275503
+6,hubert,pooled,INT - T,0.04242423422465227
+6,hubert,T alpha,max,1000000.0
+6,encoder mean,fold-wise,U,0.12819173555076258
+6,encoder mean,pooled,U,0.12349842238929948
+6,encoder mean,scale ratio,U,0.23669906325973644
+6,encoder mean,fold-wise,U+E,0.2755483641092393
+6,encoder mean,pooled,U+E,0.27438642093948185
+6,encoder mean,scale ratio,U+E,0.2549878814385901
+6,encoder mean,fold-wise,T,0.40289789262299536
+6,encoder mean,pooled,T,0.18662361646598302
+6,encoder mean,scale ratio,T,0.35923948853794885
+6,encoder mean,fold-wise,INT,0.4007377896777943
+6,encoder mean,pooled,INT,0.24000746406302584
+6,encoder mean,scale ratio,INT,0.32051003897137154
+6,encoder mean,fold-wise,INT - U+E,0.12518942556855506
+6,encoder mean,pooled,INT - U+E,-0.034378956876456035
+6,encoder mean,fold-wise,T - U+E,0.12734952851375617
+6,encoder mean,pooled,T - U+E,-0.08776280447349888
+6,encoder mean,fold-wise,INT - T,-0.00216010294520112
+6,encoder mean,pooled,INT - T,0.05338384759704283
+6,encoder mean,T alpha,max,1000000.0
+7,wavlm,fold-wise,U,0.12084299019472854
+7,wavlm,pooled,U,0.14125273630304452
+7,wavlm,scale ratio,U,0.36570720699713566
+7,wavlm,fold-wise,U+E,0.2702941680219156
+7,wavlm,pooled,U+E,0.2832619565140573
+7,wavlm,scale ratio,U+E,0.35716626015631986
+7,wavlm,fold-wise,T,0.3803236701390395
+7,wavlm,pooled,T,0.24880719787626362
+7,wavlm,scale ratio,T,0.3223103889902969
+7,wavlm,fold-wise,INT,0.3798205373469625
+7,wavlm,pooled,INT,0.2435713523227989
+7,wavlm,scale ratio,INT,0.3245449703027799
+7,wavlm,fold-wise,INT - U+E,0.10952636932504684
+7,wavlm,pooled,INT - U+E,-0.03969060419125836
+7,wavlm,fold-wise,T - U+E,0.11002950211712388
+7,wavlm,pooled,T - U+E,-0.03445475863779362
+7,wavlm,fold-wise,INT - T,-0.000503132792077037
+7,wavlm,pooled,INT - T,-0.00523584555346474
+7,wavlm,T alpha,max,1000000.0
+7,hubert,fold-wise,U,0.14383491174216365
+7,hubert,pooled,U,0.15442869274825863
+7,hubert,scale ratio,U,0.38296450759368234
+7,hubert,fold-wise,U+E,0.2896535508117493
+7,hubert,pooled,U+E,0.28680092509059396
+7,hubert,scale ratio,U+E,0.37539011089044944
+7,hubert,fold-wise,T,0.36652654312798516
+7,hubert,pooled,T,0.3248573644429395
+7,hubert,scale ratio,T,0.2709937815959134
+7,hubert,fold-wise,INT,0.36402766395452213
+7,hubert,pooled,INT,0.31270764761738085
+7,hubert,scale ratio,INT,0.2778812466981493
+7,hubert,fold-wise,INT - U+E,0.07437411314277287
+7,hubert,pooled,INT - U+E,0.025906722526786885
+7,hubert,fold-wise,T - U+E,0.07687299231623583
+7,hubert,pooled,T - U+E,0.03805643935234554
+7,hubert,fold-wise,INT - T,-0.0024988791734629635
+7,hubert,pooled,INT - T,-0.012149716825558656
+7,hubert,T alpha,max,1000.0
+7,encoder mean,fold-wise,U,0.13233895096844608
+7,encoder mean,pooled,U,0.14784071452565156
+7,encoder mean,scale ratio,U,0.37433585729540897
+7,encoder mean,fold-wise,U+E,0.27997385941683245
+7,encoder mean,pooled,U+E,0.2850314408023256
+7,encoder mean,scale ratio,U+E,0.36627818552338465
+7,encoder mean,fold-wise,T,0.37342510663351236
+7,encoder mean,pooled,T,0.2868322811596016
+7,encoder mean,scale ratio,T,0.29665208529310516
+7,encoder mean,fold-wise,INT,0.37192410065074233
+7,encoder mean,pooled,INT,0.27813949997008985
+7,encoder mean,scale ratio,INT,0.30121310850046457
+7,encoder mean,fold-wise,INT - U+E,0.09195024123390985
+7,encoder mean,pooled,INT - U+E,-0.006891940832235738
+7,encoder mean,fold-wise,T - U+E,0.09345124721667986
+7,encoder mean,pooled,T - U+E,0.0018008403572759603
+7,encoder mean,fold-wise,INT - T,-0.0015010059827700003
+7,encoder mean,pooled,INT - T,-0.008692781189511698
+7,encoder mean,T alpha,max,500500.0
+8,wavlm,fold-wise,U,0.1361316529291681
+8,wavlm,pooled,U,0.16611433038585552
+8,wavlm,scale ratio,U,0.24670503930526777
+8,wavlm,fold-wise,U+E,0.29914023851036126
+8,wavlm,pooled,U+E,0.3184625332673526
+8,wavlm,scale ratio,U+E,0.2967067676020613
+8,wavlm,fold-wise,T,0.3539096337640096
+8,wavlm,pooled,T,0.14872812722425624
+8,wavlm,scale ratio,T,0.4855866430812613
+8,wavlm,fold-wise,INT,0.33177287909363035
+8,wavlm,pooled,INT,0.2533310905547002
+8,wavlm,scale ratio,INT,0.3086125002377557
+8,wavlm,fold-wise,INT - U+E,0.03263264058326909
+8,wavlm,pooled,INT - U+E,-0.06513144271265238
+8,wavlm,fold-wise,T - U+E,0.05476939525364832
+8,wavlm,pooled,T - U+E,-0.16973440604309634
+8,wavlm,fold-wise,INT - T,-0.022136754670379222
+8,wavlm,pooled,INT - T,0.10460296333044398
+8,wavlm,T alpha,max,1000000.0
+8,hubert,fold-wise,U,0.16747477877681163
+8,hubert,pooled,U,0.19411959175064564
+8,hubert,scale ratio,U,0.3265985648359784
+8,hubert,fold-wise,U+E,0.2886883412825268
+8,hubert,pooled,U+E,0.3104763202897587
+8,hubert,scale ratio,U+E,0.401213601802947
+8,hubert,fold-wise,T,0.36812571590394666
+8,hubert,pooled,T,0.30475728525678497
+8,hubert,scale ratio,T,0.2151383544968902
+8,hubert,fold-wise,INT,0.36696717255912703
+8,hubert,pooled,INT,0.3333393269178713
+8,hubert,scale ratio,INT,0.222432344850357
+8,hubert,fold-wise,INT - U+E,0.07827883127660018
+8,hubert,pooled,INT - U+E,0.022863006628112564
+8,hubert,fold-wise,T - U+E,0.07943737462141988
+8,hubert,pooled,T - U+E,-0.0057190350329737365
+8,hubert,fold-wise,INT - T,-0.0011585433448196923
+8,hubert,pooled,INT - T,0.02858204166108631
+8,hubert,T alpha,max,10000.0
+8,encoder mean,fold-wise,U,0.15180321585298986
+8,encoder mean,pooled,U,0.1801169610682506
+8,encoder mean,scale ratio,U,0.2866518020706231
+8,encoder mean,fold-wise,U+E,0.293914289896444
+8,encoder mean,pooled,U+E,0.3144694267785556
+8,encoder mean,scale ratio,U+E,0.3489601847025042
+8,encoder mean,fold-wise,T,0.3610176748339781
+8,encoder mean,pooled,T,0.22674270624052062
+8,encoder mean,scale ratio,T,0.35036249878907577
+8,encoder mean,fold-wise,INT,0.34937002582637866
+8,encoder mean,pooled,INT,0.29333520873628577
+8,encoder mean,scale ratio,INT,0.26552242254405634
+8,encoder mean,fold-wise,INT - U+E,0.055455735929934635
+8,encoder mean,pooled,INT - U+E,-0.021134218042269906
+8,encoder mean,fold-wise,T - U+E,0.0671033849375341
+8,encoder mean,pooled,T - U+E,-0.08772672053803504
+8,encoder mean,fold-wise,INT - T,-0.011647649007599457
+8,encoder mean,pooled,INT - T,0.06659250249576515
+8,encoder mean,T alpha,max,505000.0
+9,wavlm,fold-wise,U,0.09045606778230253
+9,wavlm,pooled,U,0.09282905871732487
+9,wavlm,scale ratio,U,0.2310431538403223
+9,wavlm,fold-wise,U+E,0.30709518626345395
+9,wavlm,pooled,U+E,0.3015254390029054
+9,wavlm,scale ratio,U+E,0.23774216785711136
+9,wavlm,fold-wise,T,0.39612370624390114
+9,wavlm,pooled,T,0.10404222736245188
+9,wavlm,scale ratio,T,0.8087642222238746
+9,wavlm,fold-wise,INT,0.36273290594869456
+9,wavlm,pooled,INT,0.27329311330034106
+9,wavlm,scale ratio,INT,0.2518212452655917
+9,wavlm,fold-wise,INT - U+E,0.05563771968524061
+9,wavlm,pooled,INT - U+E,-0.02823232570256431
+9,wavlm,fold-wise,T - U+E,0.08902851998044714
+9,wavlm,pooled,T - U+E,-0.19748321164045354
+9,wavlm,fold-wise,INT - T,-0.033390800295206524
+9,wavlm,pooled,INT - T,0.1692508859378892
+9,wavlm,T alpha,max,1000000.0
+9,hubert,fold-wise,U,0.17054220081130456
+9,hubert,pooled,U,0.1452025035525108
+9,hubert,scale ratio,U,0.33039886081282294
+9,hubert,fold-wise,U+E,0.33166072792226314
+9,hubert,pooled,U+E,0.31419302156745116
+9,hubert,scale ratio,U+E,0.2981402459437645
+9,hubert,fold-wise,T,0.37850741104645635
+9,hubert,pooled,T,-0.02207321553389389
+9,hubert,scale ratio,T,2.8580802893309163
+9,hubert,fold-wise,INT,0.37244545382260347
+9,hubert,pooled,INT,0.1243546402618332
+9,hubert,scale ratio,INT,0.4683154006621474
+9,hubert,fold-wise,INT - U+E,0.04078472590034029
+9,hubert,pooled,INT - U+E,-0.18983838130561795
+9,hubert,fold-wise,T - U+E,0.04684668312419324
+9,hubert,pooled,T - U+E,-0.336266237101345
+9,hubert,fold-wise,INT - T,-0.006061957223852936
+9,hubert,pooled,INT - T,0.1464278557957271
+9,hubert,T alpha,max,1000000.0
+9,encoder mean,fold-wise,U,0.13049913429680354
+9,encoder mean,pooled,U,0.11901578113491784
+9,encoder mean,scale ratio,U,0.2807210073265726
+9,encoder mean,fold-wise,U+E,0.31937795709285854
+9,encoder mean,pooled,U+E,0.30785923028517825
+9,encoder mean,scale ratio,U+E,0.26794120690043793
+9,encoder mean,fold-wise,T,0.38731555864517875
+9,encoder mean,pooled,T,0.04098450591427899
+9,encoder mean,scale ratio,T,1.8334222557773954
+9,encoder mean,fold-wise,INT,0.367589179885649
+9,encoder mean,pooled,INT,0.19882387678108712
+9,encoder mean,scale ratio,INT,0.36006832296386954
+9,encoder mean,fold-wise,INT - U+E,0.04821122279279045
+9,encoder mean,pooled,INT - U+E,-0.10903535350409113
+9,encoder mean,fold-wise,T - U+E,0.06793760155232019
+9,encoder mean,pooled,T - U+E,-0.26687472437089926
+9,encoder mean,fold-wise,INT - T,-0.01972637875952973
+9,encoder mean,pooled,INT - T,0.15783937086680816
+9,encoder mean,T alpha,max,1000000.0
+10,wavlm,fold-wise,U,0.15186959246792492
+10,wavlm,pooled,U,0.1402252631508548
+10,wavlm,scale ratio,U,0.21210439104879672
+10,wavlm,fold-wise,U+E,0.33517547265180764
+10,wavlm,pooled,U+E,0.3330716217401066
+10,wavlm,scale ratio,U+E,0.218417966462998
+10,wavlm,fold-wise,T,0.4204737356487334
+10,wavlm,pooled,T,0.1719482602081898
+10,wavlm,scale ratio,T,0.5396614882998504
+10,wavlm,fold-wise,INT,0.41606091632117037
+10,wavlm,pooled,INT,0.15950848291464217
+10,wavlm,scale ratio,INT,0.5490507613454245
+10,wavlm,fold-wise,INT - U+E,0.08088544366936273
+10,wavlm,pooled,INT - U+E,-0.17356313882546445
+10,wavlm,fold-wise,T - U+E,0.08529826299692579
+10,wavlm,pooled,T - U+E,-0.1611233615319168
+10,wavlm,fold-wise,INT - T,-0.0044128193275630645
+10,wavlm,pooled,INT - T,-0.01243977729354763
+10,wavlm,T alpha,max,1000000.0
+10,hubert,fold-wise,U,0.12315591611041456
+10,hubert,pooled,U,0.11124786084378552
+10,hubert,scale ratio,U,0.29779192644892943
+10,hubert,fold-wise,U+E,0.25906715907353
+10,hubert,pooled,U+E,0.2636186218423155
+10,hubert,scale ratio,U+E,0.3346257708721461
+10,hubert,fold-wise,T,0.41680281718602014
+10,hubert,pooled,T,0.25629021874624164
+10,hubert,scale ratio,T,0.3612927755567219
+10,hubert,fold-wise,INT,0.4162922351547233
+10,hubert,pooled,INT,0.29588594824719827
+10,hubert,scale ratio,INT,0.3245677785002483
+10,hubert,fold-wise,INT - U+E,0.15722507608119332
+10,hubert,pooled,INT - U+E,0.032267326404882814
+10,hubert,fold-wise,T - U+E,0.15773565811249016
+10,hubert,pooled,T - U+E,-0.007328403096073854
+10,hubert,fold-wise,INT - T,-0.000510582031296843
+10,hubert,pooled,INT - T,0.03959572950095667
+10,hubert,T alpha,max,100000.0
+10,encoder mean,fold-wise,U,0.13751275428916973
+10,encoder mean,pooled,U,0.12573656199732014
+10,encoder mean,scale ratio,U,0.25494815874886306
+10,encoder mean,fold-wise,U+E,0.2971213158626688
+10,encoder mean,pooled,U+E,0.2983451217912111
+10,encoder mean,scale ratio,U+E,0.27652186866757206
+10,encoder mean,fold-wise,T,0.4186382764173768
+10,encoder mean,pooled,T,0.21411923947721573
+10,encoder mean,scale ratio,T,0.45047713192828615
+10,encoder mean,fold-wise,INT,0.41617657573794686
+10,encoder mean,pooled,INT,0.2276972155809202
+10,encoder mean,scale ratio,INT,0.4368092699228364
+10,encoder mean,fold-wise,INT - U+E,0.11905525987527803
+10,encoder mean,pooled,INT - U+E,-0.07064790621029082
+10,encoder mean,fold-wise,T - U+E,0.12151696055470798
+10,encoder mean,pooled,T - U+E,-0.08422588231399533
+10,encoder mean,fold-wise,INT - T,-0.002461700679429954
+10,encoder mean,pooled,INT - T,0.01357797610370452
+10,encoder mean,T alpha,max,550000.0
+11,wavlm,fold-wise,U,0.1114030264281214
+11,wavlm,pooled,U,0.09124378501432666
+11,wavlm,scale ratio,U,0.27047889564007116
+11,wavlm,fold-wise,U+E,0.26181088933068847
+11,wavlm,pooled,U+E,0.2603932671932969
+11,wavlm,scale ratio,U+E,0.22661877514773848
+11,wavlm,fold-wise,T,0.3764076565785071
+11,wavlm,pooled,T,0.27966995944107087
+11,wavlm,scale ratio,T,0.3827090828261257
+11,wavlm,fold-wise,INT,0.3764076565785071
+11,wavlm,pooled,INT,0.27966995944107087
+11,wavlm,scale ratio,INT,0.3827090828261257
+11,wavlm,fold-wise,INT - U+E,0.1145967672478187
+11,wavlm,pooled,INT - U+E,0.01927669224777399
+11,wavlm,fold-wise,T - U+E,0.1145967672478187
+11,wavlm,pooled,T - U+E,0.01927669224777399
+11,wavlm,fold-wise,INT - T,0.0
+11,wavlm,pooled,INT - T,0.0
+11,wavlm,T alpha,max,10000.0
+11,hubert,fold-wise,U,0.12424979912881745
+11,hubert,pooled,U,0.10591930747503552
+11,hubert,scale ratio,U,0.24361462239477824
+11,hubert,fold-wise,U+E,0.26835030531591514
+11,hubert,pooled,U+E,0.26557953027560105
+11,hubert,scale ratio,U+E,0.26613099783623195
+11,hubert,fold-wise,T,0.3128369970117859
+11,hubert,pooled,T,0.023058689704251286
+11,hubert,scale ratio,T,0.9624930211694498
+11,hubert,fold-wise,INT,0.30330999496086386
+11,hubert,pooled,INT,0.09738079225279435
+11,hubert,scale ratio,INT,0.32849745616578
+11,hubert,fold-wise,INT - U+E,0.03495968964494872
+11,hubert,pooled,INT - U+E,-0.16819873802280663
+11,hubert,fold-wise,T - U+E,0.04448669169587075
+11,hubert,pooled,T - U+E,-0.24252084057134973
+11,hubert,fold-wise,INT - T,-0.009527002050922035
+11,hubert,pooled,INT - T,0.07432210254854307
+11,hubert,T alpha,max,1000000.0
+11,encoder mean,fold-wise,U,0.11782641277846942
+11,encoder mean,pooled,U,0.09858154624468109
+11,encoder mean,scale ratio,U,0.2570467590174247
+11,encoder mean,fold-wise,U+E,0.2650805973233018
+11,encoder mean,pooled,U+E,0.26298639873444896
+11,encoder mean,scale ratio,U+E,0.24637488649198522
+11,encoder mean,fold-wise,T,0.3446223267951465
+11,encoder mean,pooled,T,0.15136432457266108
+11,encoder mean,scale ratio,T,0.6726010519977877
+11,encoder mean,fold-wise,INT,0.3398588257696855
+11,encoder mean,pooled,INT,0.1885253758469326
+11,encoder mean,scale ratio,INT,0.3556032694959529
+11,encoder mean,fold-wise,INT - U+E,0.07477822844638371
+11,encoder mean,pooled,INT - U+E,-0.07446102288751633
+11,encoder mean,fold-wise,T - U+E,0.07954172947184472
+11,encoder mean,pooled,T - U+E,-0.11162207416178788
+11,encoder mean,fold-wise,INT - T,-0.004763501025461018
+11,encoder mean,pooled,INT - T,0.03716105127427154
+11,encoder mean,T alpha,max,505000.0
+12,wavlm,fold-wise,U,0.051750175681607835
+12,wavlm,pooled,U,0.03984666542362781
+12,wavlm,scale ratio,U,0.16050965902348177
+12,wavlm,fold-wise,U+E,0.2553850642734136
+12,wavlm,pooled,U+E,0.245918984385833
+12,wavlm,scale ratio,U+E,0.22183037137664355
+12,wavlm,fold-wise,T,0.32279407743171323
+12,wavlm,pooled,T,-0.09076748191711718
+12,wavlm,scale ratio,T,3.8225223612508263
+12,wavlm,fold-wise,INT,0.32279407743171323
+12,wavlm,pooled,INT,-0.09076748191711718
+12,wavlm,scale ratio,INT,3.8225223612508263
+12,wavlm,fold-wise,INT - U+E,0.06740901315829965
+12,wavlm,pooled,INT - U+E,-0.33668646630295024
+12,wavlm,fold-wise,T - U+E,0.06740901315829965
+12,wavlm,pooled,T - U+E,-0.33668646630295024
+12,wavlm,fold-wise,INT - T,0.0
+12,wavlm,pooled,INT - T,0.0
+12,wavlm,T alpha,max,1000000.0
+12,hubert,fold-wise,U,0.03102284267936047
+12,hubert,pooled,U,-0.010587333314093755
+12,hubert,scale ratio,U,0.2683234087038468
+12,hubert,fold-wise,U+E,0.22285855305813743
+12,hubert,pooled,U+E,0.19315640122616373
+12,hubert,scale ratio,U+E,0.23395056138581397
+12,hubert,fold-wise,T,0.2892460356420789
+12,hubert,pooled,T,0.1281890040734802
+12,hubert,scale ratio,T,0.5722444165590957
+12,hubert,fold-wise,INT,0.2718514544103559
+12,hubert,pooled,INT,0.1406049272153932
+12,hubert,scale ratio,INT,0.4406890298379747
+12,hubert,fold-wise,INT - U+E,0.04899290135221853
+12,hubert,pooled,INT - U+E,-0.05255147401077056
+12,hubert,fold-wise,T - U+E,0.06638748258394146
+12,hubert,pooled,T - U+E,-0.06496739715268356
+12,hubert,fold-wise,INT - T,-0.017394581231722932
+12,hubert,pooled,INT - T,0.012415923141912992
+12,hubert,T alpha,max,1000000.0
+12,encoder mean,fold-wise,U,0.04138650918048415
+12,encoder mean,pooled,U,0.014629666054767027
+12,encoder mean,scale ratio,U,0.21441653386366427
+12,encoder mean,fold-wise,U+E,0.23912180866577554
+12,encoder mean,pooled,U+E,0.21953769280599839
+12,encoder mean,scale ratio,U+E,0.22789046638122876
+12,encoder mean,fold-wise,T,0.30602005653689607
+12,encoder mean,pooled,T,0.018710761078181502
+12,encoder mean,scale ratio,T,2.197383388904961
+12,encoder mean,fold-wise,INT,0.29732276592103457
+12,encoder mean,pooled,INT,0.024918722649138005
+12,encoder mean,scale ratio,INT,2.1316056955444007
+12,encoder mean,fold-wise,INT - U+E,0.05820095725525909
+12,encoder mean,pooled,INT - U+E,-0.1946189701568604
+12,encoder mean,fold-wise,T - U+E,0.06689824787112056
+12,encoder mean,pooled,T - U+E,-0.2008269317278169
+12,encoder mean,fold-wise,INT - T,-0.008697290615861466
+12,encoder mean,pooled,INT - T,0.006207961570956496
+12,encoder mean,T alpha,max,1000000.0
+13,wavlm,fold-wise,U,0.03761352979648884
+13,wavlm,pooled,U,0.028261156117354344
+13,wavlm,scale ratio,U,0.2326568809126022
+13,wavlm,fold-wise,U+E,0.27031129252517233
+13,wavlm,pooled,U+E,0.2440433835359712
+13,wavlm,scale ratio,U+E,0.2827193279612378
+13,wavlm,fold-wise,T,0.3055477222073872
+13,wavlm,pooled,T,0.23071473438001186
+13,wavlm,scale ratio,T,0.2200651014238733
+13,wavlm,fold-wise,INT,0.305761101796064
+13,wavlm,pooled,INT,0.22367564232221893
+13,wavlm,scale ratio,INT,0.22693019125469724
+13,wavlm,fold-wise,INT - U+E,0.03544980927089169
+13,wavlm,pooled,INT - U+E,-0.020367741213752236
+13,wavlm,fold-wise,T - U+E,0.035236429682214875
+13,wavlm,pooled,T - U+E,-0.013328649155959304
+13,wavlm,fold-wise,INT - T,0.0002133795886768147
+13,wavlm,pooled,INT - T,-0.007039092057792931
+13,wavlm,T alpha,max,1000000.0
+13,hubert,fold-wise,U,0.06910213391961291
+13,hubert,pooled,U,0.08661542026592069
+13,hubert,scale ratio,U,0.31414909749440595
+13,hubert,fold-wise,U+E,0.2609602391500146
+13,hubert,pooled,U+E,0.2562946169898622
+13,hubert,scale ratio,U+E,0.36866277835998845
+13,hubert,fold-wise,T,0.3628594794203508
+13,hubert,pooled,T,0.35290225031070505
+13,hubert,scale ratio,T,0.2920396258463268
+13,hubert,fold-wise,INT,0.3628594794203508
+13,hubert,pooled,INT,0.35290225031070505
+13,hubert,scale ratio,INT,0.2920396258463268
+13,hubert,fold-wise,INT - U+E,0.10189924027033626
+13,hubert,pooled,INT - U+E,0.09660763332084281
+13,hubert,fold-wise,T - U+E,0.10189924027033626
+13,hubert,pooled,T - U+E,0.09660763332084281
+13,hubert,fold-wise,INT - T,0.0
+13,hubert,pooled,INT - T,0.0
+13,hubert,T alpha,max,1000.0
+13,encoder mean,fold-wise,U,0.053357831858050875
+13,encoder mean,pooled,U,0.057438288191637515
+13,encoder mean,scale ratio,U,0.2734029892035041
+13,encoder mean,fold-wise,U+E,0.26563576583759346
+13,encoder mean,pooled,U+E,0.2501690002629167
+13,encoder mean,scale ratio,U+E,0.3256910531606131
+13,encoder mean,fold-wise,T,0.334203600813869
+13,encoder mean,pooled,T,0.29180849234535844
+13,encoder mean,scale ratio,T,0.2560523636351001
+13,encoder mean,fold-wise,INT,0.3343102906082074
+13,encoder mean,pooled,INT,0.28828894631646196
+13,encoder mean,scale ratio,INT,0.25948490855051204
+13,encoder mean,fold-wise,INT - U+E,0.06867452477061398
+13,encoder mean,pooled,INT - U+E,0.03811994605354529
+13,encoder mean,fold-wise,T - U+E,0.06856783497627557
+13,encoder mean,pooled,T - U+E,0.041639492082441755
+13,encoder mean,fold-wise,INT - T,0.00010668979433840736
+13,encoder mean,pooled,INT - T,-0.0035195460288964656
+13,encoder mean,T alpha,max,500500.0
+14,wavlm,fold-wise,U,0.08935228522134463
+14,wavlm,pooled,U,0.10043449226586847
+14,wavlm,scale ratio,U,0.19778383792603582
+14,wavlm,fold-wise,U+E,0.2547074300714523
+14,wavlm,pooled,U+E,0.27684113396739896
+14,wavlm,scale ratio,U+E,0.2388618825804338
+14,wavlm,fold-wise,T,0.34498336764620346
+14,wavlm,pooled,T,0.19040808770520898
+14,wavlm,scale ratio,T,0.3838732019950648
+14,wavlm,fold-wise,INT,0.3430315204888425
+14,wavlm,pooled,INT,0.12176336294413526
+14,wavlm,scale ratio,INT,0.610184578326833
+14,wavlm,fold-wise,INT - U+E,0.08832409041739021
+14,wavlm,pooled,INT - U+E,-0.15507777102326367
+14,wavlm,fold-wise,T - U+E,0.0902759375747511
+14,wavlm,pooled,T - U+E,-0.08643304626218995
+14,wavlm,fold-wise,INT - T,-0.0019518471573608703
+14,wavlm,pooled,INT - T,-0.06864472476107374
+14,wavlm,T alpha,max,1000000.0
+14,hubert,fold-wise,U,0.0884510635914706
+14,hubert,pooled,U,0.08211481567900987
+14,hubert,scale ratio,U,0.2237710393635411
+14,hubert,fold-wise,U+E,0.2672893411430353
+14,hubert,pooled,U+E,0.27629423428722394
+14,hubert,scale ratio,U+E,0.2040998890699647
+14,hubert,fold-wise,T,0.34591758617032403
+14,hubert,pooled,T,0.1661221150456859
+14,hubert,scale ratio,T,0.40219292334283907
+14,hubert,fold-wise,INT,0.34187781057468664
+14,hubert,pooled,INT,0.15082602197125033
+14,hubert,scale ratio,INT,0.4103827016717902
+14,hubert,fold-wise,INT - U+E,0.0745884694316513
+14,hubert,pooled,INT - U+E,-0.12546821231597358
+14,hubert,fold-wise,T - U+E,0.07862824502728873
+14,hubert,pooled,T - U+E,-0.11017211924153802
+14,hubert,fold-wise,INT - T,-0.004039775595637415
+14,hubert,pooled,INT - T,-0.015296093074435546
+14,hubert,T alpha,max,1000000.0
+14,encoder mean,fold-wise,U,0.08890167440640762
+14,encoder mean,pooled,U,0.09127465397243917
+14,encoder mean,scale ratio,U,0.21077743864478846
+14,encoder mean,fold-wise,U+E,0.2609983856072438
+14,encoder mean,pooled,U+E,0.2765676841273115
+14,encoder mean,scale ratio,U+E,0.22148088582519926
+14,encoder mean,fold-wise,T,0.34545047690826375
+14,encoder mean,pooled,T,0.17826510137544743
+14,encoder mean,scale ratio,T,0.39303306266895194
+14,encoder mean,fold-wise,INT,0.34245466553176457
+14,encoder mean,pooled,INT,0.1362946924576928
+14,encoder mean,scale ratio,INT,0.5102836399993116
+14,encoder mean,fold-wise,INT - U+E,0.08145627992452076
+14,encoder mean,pooled,INT - U+E,-0.14027299166961862
+14,encoder mean,fold-wise,T - U+E,0.08445209130101991
+14,encoder mean,pooled,T - U+E,-0.09830258275186399
+14,encoder mean,fold-wise,INT - T,-0.0029958113764991428
+14,encoder mean,pooled,INT - T,-0.041970408917754644
+14,encoder mean,T alpha,max,1000000.0
+15,wavlm,fold-wise,U,0.10581655074908534
+15,wavlm,pooled,U,0.10381732553449254
+15,wavlm,scale ratio,U,0.23249905672331006
+15,wavlm,fold-wise,U+E,0.2869762651117506
+15,wavlm,pooled,U+E,0.278417962432443
+15,wavlm,scale ratio,U+E,0.2613250407650125
+15,wavlm,fold-wise,T,0.3898818494784407
+15,wavlm,pooled,T,0.16658738695482175
+15,wavlm,scale ratio,T,0.5202430294771766
+15,wavlm,fold-wise,INT,0.388187740732473
+15,wavlm,pooled,INT,0.16464014833472987
+15,wavlm,scale ratio,INT,0.5216867801983034
+15,wavlm,fold-wise,INT - U+E,0.1012114756207224
+15,wavlm,pooled,INT - U+E,-0.1137778140977131
+15,wavlm,fold-wise,T - U+E,0.10290558436669005
+15,wavlm,pooled,T - U+E,-0.11183057547762121
+15,wavlm,fold-wise,INT - T,-0.00169410874596765
+15,wavlm,pooled,INT - T,-0.0019472386200918804
+15,wavlm,T alpha,max,1000000.0
+15,hubert,fold-wise,U,0.1658658354785333
+15,hubert,pooled,U,0.16390508445650484
+15,hubert,scale ratio,U,0.3211028586123623
+15,hubert,fold-wise,U+E,0.3126579298021238
+15,hubert,pooled,U+E,0.3029557399801118
+15,hubert,scale ratio,U+E,0.33557850459839916
+15,hubert,fold-wise,T,0.4031915341683361
+15,hubert,pooled,T,0.011932518762430197
+15,hubert,scale ratio,T,2.7474850549012118
+15,hubert,fold-wise,INT,0.4031915341683361
+15,hubert,pooled,INT,0.011932518762430197
+15,hubert,scale ratio,INT,2.7474850549012118
+15,hubert,fold-wise,INT - U+E,0.09053360436621227
+15,hubert,pooled,INT - U+E,-0.29102322121768165
+15,hubert,fold-wise,T - U+E,0.09053360436621227
+15,hubert,pooled,T - U+E,-0.29102322121768165
+15,hubert,fold-wise,INT - T,0.0
+15,hubert,pooled,INT - T,0.0
+15,hubert,T alpha,max,1000000.0
+15,encoder mean,fold-wise,U,0.13584119311380932
+15,encoder mean,pooled,U,0.1338612049954987
+15,encoder mean,scale ratio,U,0.2768009576678362
+15,encoder mean,fold-wise,U+E,0.2998170974569372
+15,encoder mean,pooled,U+E,0.2906868512062774
+15,encoder mean,scale ratio,U+E,0.29845177268170586
+15,encoder mean,fold-wise,T,0.39653669182338835
+15,encoder mean,pooled,T,0.08925995285862598
+15,encoder mean,scale ratio,T,1.6338640421891941
+15,encoder mean,fold-wise,INT,0.39568963745040453
+15,encoder mean,pooled,INT,0.08828633354858004
+15,encoder mean,scale ratio,INT,1.6345859175497575
+15,encoder mean,fold-wise,INT - U+E,0.09587253999346734
+15,encoder mean,pooled,INT - U+E,-0.20240051765769737
+15,encoder mean,fold-wise,T - U+E,0.09671959436645117
+15,encoder mean,pooled,T - U+E,-0.20142689834765143
+15,encoder mean,fold-wise,INT - T,-0.000847054372983825
+15,encoder mean,pooled,INT - T,-0.0009736193100459402
+15,encoder mean,T alpha,max,1000000.0
+16,wavlm,fold-wise,U,0.17131020873244754
+16,wavlm,pooled,U,0.1680535714036724
+16,wavlm,scale ratio,U,0.313505570367841
+16,wavlm,fold-wise,U+E,0.2912090102075278
+16,wavlm,pooled,U+E,0.29430017696701744
+16,wavlm,scale ratio,U+E,0.23819565016465435
+16,wavlm,fold-wise,T,0.3834333188661922
+16,wavlm,pooled,T,0.2277967427237515
+16,wavlm,scale ratio,T,0.49103283826048827
+16,wavlm,fold-wise,INT,0.3834333188661922
+16,wavlm,pooled,INT,0.2277967427237515
+16,wavlm,scale ratio,INT,0.49103283826048827
+16,wavlm,fold-wise,INT - U+E,0.09222430865866434
+16,wavlm,pooled,INT - U+E,-0.06650343424326594
+16,wavlm,fold-wise,T - U+E,0.09222430865866434
+16,wavlm,pooled,T - U+E,-0.06650343424326594
+16,wavlm,fold-wise,INT - T,0.0
+16,wavlm,pooled,INT - T,0.0
+16,wavlm,T alpha,max,100000.0
+16,hubert,fold-wise,U,0.1969021602585981
+16,hubert,pooled,U,0.1936791306345237
+16,hubert,scale ratio,U,0.27748443101555825
+16,hubert,fold-wise,U+E,0.30761948508519493
+16,hubert,pooled,U+E,0.3207091516042006
+16,hubert,scale ratio,U+E,0.2247910321861791
+16,hubert,fold-wise,T,0.40745990075011457
+16,hubert,pooled,T,0.3403335195282126
+16,hubert,scale ratio,T,0.21215933372123563
+16,hubert,fold-wise,INT,0.40745990075011457
+16,hubert,pooled,INT,0.3403335195282126
+16,hubert,scale ratio,INT,0.21215933372123563
+16,hubert,fold-wise,INT - U+E,0.09984041566491964
+16,hubert,pooled,INT - U+E,0.019624367924012034
+16,hubert,fold-wise,T - U+E,0.09984041566491964
+16,hubert,pooled,T - U+E,0.019624367924012034
+16,hubert,fold-wise,INT - T,0.0
+16,hubert,pooled,INT - T,0.0
+16,hubert,T alpha,max,10000.0
+16,encoder mean,fold-wise,U,0.18410618449552282
+16,encoder mean,pooled,U,0.18086635101909804
+16,encoder mean,scale ratio,U,0.29549500069169965
+16,encoder mean,fold-wise,U+E,0.2994142476463614
+16,encoder mean,pooled,U+E,0.307504664285609
+16,encoder mean,scale ratio,U+E,0.23149334117541673
+16,encoder mean,fold-wise,T,0.3954466098081534
+16,encoder mean,pooled,T,0.2840651311259821
+16,encoder mean,scale ratio,T,0.35159608599086195
+16,encoder mean,fold-wise,INT,0.3954466098081534
+16,encoder mean,pooled,INT,0.2840651311259821
+16,encoder mean,scale ratio,INT,0.35159608599086195
+16,encoder mean,fold-wise,INT - U+E,0.09603236216179198
+16,encoder mean,pooled,INT - U+E,-0.02343953315962695
+16,encoder mean,fold-wise,T - U+E,0.09603236216179198
+16,encoder mean,pooled,T - U+E,-0.02343953315962695
+16,encoder mean,fold-wise,INT - T,0.0
+16,encoder mean,pooled,INT - T,0.0
+16,encoder mean,T alpha,max,55000.0
+17,wavlm,fold-wise,U,0.05598938412652769
+17,wavlm,pooled,U,0.06583219366116487
+17,wavlm,scale ratio,U,0.23664193796937888
+17,wavlm,fold-wise,U+E,0.1951861376515689
+17,wavlm,pooled,U+E,0.20385471285055656
+17,wavlm,scale ratio,U+E,0.370356206536916
+17,wavlm,fold-wise,T,0.3796691272939621
+17,wavlm,pooled,T,0.2591755323296302
+17,wavlm,scale ratio,T,0.25935827830621777
+17,wavlm,fold-wise,INT,0.3906535416924853
+17,wavlm,pooled,INT,0.2880273497322066
+17,wavlm,scale ratio,INT,0.20045327461189963
+17,wavlm,fold-wise,INT - U+E,0.19546740404091642
+17,wavlm,pooled,INT - U+E,0.08417263688165011
+17,wavlm,fold-wise,T - U+E,0.18448298964239326
+17,wavlm,pooled,T - U+E,0.05532081947907361
+17,wavlm,fold-wise,INT - T,0.010984414398523193
+17,wavlm,pooled,INT - T,0.02885181740257649
+17,wavlm,T alpha,max,1000000.0
+17,hubert,fold-wise,U,0.028255114440946704
+17,hubert,pooled,U,0.04191358968539453
+17,hubert,scale ratio,U,0.24825604623083192
+17,hubert,fold-wise,U+E,0.20434917099452288
+17,hubert,pooled,U+E,0.21950700264229125
+17,hubert,scale ratio,U+E,0.33034643383164564
+17,hubert,fold-wise,T,0.3571095412417275
+17,hubert,pooled,T,0.3195328791685618
+17,hubert,scale ratio,T,0.28414971377539155
+17,hubert,fold-wise,INT,0.362275472853572
+17,hubert,pooled,INT,0.32595998707536594
+17,hubert,scale ratio,INT,0.28759884387755674
+17,hubert,fold-wise,INT - U+E,0.15792630185904913
+17,hubert,pooled,INT - U+E,0.1064529844330747
+17,hubert,fold-wise,T - U+E,0.1527603702472046
+17,hubert,pooled,T - U+E,0.10002587652627061
+17,hubert,fold-wise,INT - T,0.005165931611844522
+17,hubert,pooled,INT - T,0.006427107906804073
+17,hubert,T alpha,max,1000.0
+17,encoder mean,fold-wise,U,0.042122249283737194
+17,encoder mean,pooled,U,0.0538728916732797
+17,encoder mean,scale ratio,U,0.2424489921001054
+17,encoder mean,fold-wise,U+E,0.19976765432304588
+17,encoder mean,pooled,U+E,0.21168085774642392
+17,encoder mean,scale ratio,U+E,0.35035132018428083
+17,encoder mean,fold-wise,T,0.3683893342678448
+17,encoder mean,pooled,T,0.289354205749096
+17,encoder mean,scale ratio,T,0.27175399604080464
+17,encoder mean,fold-wise,INT,0.3764645072730286
+17,encoder mean,pooled,INT,0.3069936684037863
+17,encoder mean,scale ratio,INT,0.2440260592447282
+17,encoder mean,fold-wise,INT - U+E,0.17669685294998277
+17,encoder mean,pooled,INT - U+E,0.09531281065736241
+17,encoder mean,fold-wise,T - U+E,0.16862167994479893
+17,encoder mean,pooled,T - U+E,0.07767334800267212
+17,encoder mean,fold-wise,INT - T,0.008075173005183858
+17,encoder mean,pooled,INT - T,0.017639462654690283
+17,encoder mean,T alpha,max,500500.0
+18,wavlm,fold-wise,U,0.12612475718105765
+18,wavlm,pooled,U,0.1287995711648009
+18,wavlm,scale ratio,U,0.2648959355611128
+18,wavlm,fold-wise,U+E,0.28195014118326206
+18,wavlm,pooled,U+E,0.2955149457298828
+18,wavlm,scale ratio,U+E,0.2404853429223371
+18,wavlm,fold-wise,T,0.36346851254985424
+18,wavlm,pooled,T,0.1823929378781406
+18,wavlm,scale ratio,T,0.4406258773843062
+18,wavlm,fold-wise,INT,0.3313524307231954
+18,wavlm,pooled,INT,0.23391836213879913
+18,wavlm,scale ratio,INT,0.33067696679925906
+18,wavlm,fold-wise,INT - U+E,0.04940228953993333
+18,wavlm,pooled,INT - U+E,-0.061596583591083665
+18,wavlm,fold-wise,T - U+E,0.08151837136659211
+18,wavlm,pooled,T - U+E,-0.11312200785174222
+18,wavlm,fold-wise,INT - T,-0.032116081826658795
+18,wavlm,pooled,INT - T,0.051525424260658564
+18,wavlm,T alpha,max,1000000.0
+18,hubert,fold-wise,U,0.11561838675339081
+18,hubert,pooled,U,0.12703935049313217
+18,hubert,scale ratio,U,0.290008106652434
+18,hubert,fold-wise,U+E,0.2612112622775296
+18,hubert,pooled,U+E,0.26809346536730044
+18,hubert,scale ratio,U+E,0.2783192219537428
+18,hubert,fold-wise,T,0.3115726346886466
+18,hubert,pooled,T,0.18850722538317852
+18,hubert,scale ratio,T,0.44134062238081456
+18,hubert,fold-wise,INT,0.2887046950685555
+18,hubert,pooled,INT,0.1710858218344773
+18,hubert,scale ratio,INT,0.310525252789004
+18,hubert,fold-wise,INT - U+E,0.027493432791025906
+18,hubert,pooled,INT - U+E,-0.09700764353282314
+18,hubert,fold-wise,T - U+E,0.05036137241111699
+18,hubert,pooled,T - U+E,-0.0795862399841219
+18,hubert,fold-wise,INT - T,-0.022867939620091083
+18,hubert,pooled,INT - T,-0.017421403548701222
+18,hubert,T alpha,max,100000.0
+18,encoder mean,fold-wise,U,0.12087157196722423
+18,encoder mean,pooled,U,0.12791946082896655
+18,encoder mean,scale ratio,U,0.27745202110677336
+18,encoder mean,fold-wise,U+E,0.27158070173039583
+18,encoder mean,pooled,U+E,0.28180420554859165
+18,encoder mean,scale ratio,U+E,0.25940228243804
+18,encoder mean,fold-wise,T,0.3375205736192504
+18,encoder mean,pooled,T,0.18545008163065957
+18,encoder mean,scale ratio,T,0.4409832498825604
+18,encoder mean,fold-wise,INT,0.31002856289587544
+18,encoder mean,pooled,INT,0.2025020919866382
+18,encoder mean,scale ratio,INT,0.32060110979413153
+18,encoder mean,fold-wise,INT - U+E,0.038447861165479616
+18,encoder mean,pooled,INT - U+E,-0.07930211356195341
+18,encoder mean,fold-wise,T - U+E,0.06593987188885456
+18,encoder mean,pooled,T - U+E,-0.09635412391793205
+18,encoder mean,fold-wise,INT - T,-0.02749201072337494
+18,encoder mean,pooled,INT - T,0.01705201035597867
+18,encoder mean,T alpha,max,550000.0
+19,wavlm,fold-wise,U,0.14944630690117428
+19,wavlm,pooled,U,0.13604107700594753
+19,wavlm,scale ratio,U,0.24536139663809187
+19,wavlm,fold-wise,U+E,0.25783571965165925
+19,wavlm,pooled,U+E,0.25972209754950604
+19,wavlm,scale ratio,U+E,0.24720620541244565
+19,wavlm,fold-wise,T,0.3981666465116451
+19,wavlm,pooled,T,0.26571471439777844
+19,wavlm,scale ratio,T,0.3043635657112686
+19,wavlm,fold-wise,INT,0.39498542180986534
+19,wavlm,pooled,INT,0.30200030152383445
+19,wavlm,scale ratio,INT,0.26235819084590933
+19,wavlm,fold-wise,INT - U+E,0.1371497021582061
+19,wavlm,pooled,INT - U+E,0.0422782039743284
+19,wavlm,fold-wise,T - U+E,0.14033092685998586
+19,wavlm,pooled,T - U+E,0.005992616848272385
+19,wavlm,fold-wise,INT - T,-0.003181224701779737
+19,wavlm,pooled,INT - T,0.03628558712605603
+19,wavlm,T alpha,max,100000.0
+19,hubert,fold-wise,U,0.14558831433633743
+19,hubert,pooled,U,0.14987913899669125
+19,hubert,scale ratio,U,0.15297266583155775
+19,hubert,fold-wise,U+E,0.27261153661687587
+19,hubert,pooled,U+E,0.26978635348449714
+19,hubert,scale ratio,U+E,0.17289774238716252
+19,hubert,fold-wise,T,0.4119807604341412
+19,hubert,pooled,T,-0.04552443424427686
+19,hubert,scale ratio,T,3.30001067094093
+19,hubert,fold-wise,INT,0.41063832204112044
+19,hubert,pooled,INT,0.03856267797377924
+19,hubert,scale ratio,INT,1.3502492002645343
+19,hubert,fold-wise,INT - U+E,0.13802678542424457
+19,hubert,pooled,INT - U+E,-0.2312236755107179
+19,hubert,fold-wise,T - U+E,0.1393692238172654
+19,hubert,pooled,T - U+E,-0.31531078772877397
+19,hubert,fold-wise,INT - T,-0.0013424383930208273
+19,hubert,pooled,INT - T,0.0840871122180561
+19,hubert,T alpha,max,1000000.0
+19,encoder mean,fold-wise,U,0.14751731061875584
+19,encoder mean,pooled,U,0.1429601080013194
+19,encoder mean,scale ratio,U,0.19916703123482482
+19,encoder mean,fold-wise,U+E,0.2652236281342676
+19,encoder mean,pooled,U+E,0.26475422551700156
+19,encoder mean,scale ratio,U+E,0.21005197389980407
+19,encoder mean,fold-wise,T,0.4050737034728932
+19,encoder mean,pooled,T,0.1100951400767508
+19,encoder mean,scale ratio,T,1.8021871183260991
+19,encoder mean,fold-wise,INT,0.4028118719254929
+19,encoder mean,pooled,INT,0.17028148974880686
+19,encoder mean,scale ratio,INT,0.8063036955552219
+19,encoder mean,fold-wise,INT - U+E,0.13758824379122533
+19,encoder mean,pooled,INT - U+E,-0.09447273576819475
+19,encoder mean,fold-wise,T - U+E,0.13985007533862565
+19,encoder mean,pooled,T - U+E,-0.15465908544025078
+19,encoder mean,fold-wise,INT - T,-0.002261831547400282
+19,encoder mean,pooled,INT - T,0.060186349672056064
+19,encoder mean,T alpha,max,550000.0
+20,wavlm,fold-wise,U,0.07673565180261972
+20,wavlm,pooled,U,0.07665255110036762
+20,wavlm,scale ratio,U,0.23864470402043622
+20,wavlm,fold-wise,U+E,0.234569235623774
+20,wavlm,pooled,U+E,0.23347154524992322
+20,wavlm,scale ratio,U+E,0.20360348130171965
+20,wavlm,fold-wise,T,0.35376304450396723
+20,wavlm,pooled,T,0.19987745657875908
+20,wavlm,scale ratio,T,0.40013787487338476
+20,wavlm,fold-wise,INT,0.35792912656861997
+20,wavlm,pooled,INT,0.10323223423315932
+20,wavlm,scale ratio,INT,0.8776295440655671
+20,wavlm,fold-wise,INT - U+E,0.12335989094484594
+20,wavlm,pooled,INT - U+E,-0.13023931101676392
+20,wavlm,fold-wise,T - U+E,0.11919380888019322
+20,wavlm,pooled,T - U+E,-0.03359408867116418
+20,wavlm,fold-wise,INT - T,0.004166082064652709
+20,wavlm,pooled,INT - T,-0.09664522234559975
+20,wavlm,T alpha,max,1000000.0
+20,hubert,fold-wise,U,0.1287992217967268
+20,hubert,pooled,U,0.1394190438993693
+20,hubert,scale ratio,U,0.2295275361454709
+20,hubert,fold-wise,U+E,0.2379939406172226
+20,hubert,pooled,U+E,0.2526721719842775
+20,hubert,scale ratio,U+E,0.21697253011325554
+20,hubert,fold-wise,T,0.3382604427335727
+20,hubert,pooled,T,0.11407135122972577
+20,hubert,scale ratio,T,0.6608704812885283
+20,hubert,fold-wise,INT,0.3382604427335727
+20,hubert,pooled,INT,0.11407135122972577
+20,hubert,scale ratio,INT,0.6608704812885283
+20,hubert,fold-wise,INT - U+E,0.10026650211635015
+20,hubert,pooled,INT - U+E,-0.13860082075455168
+20,hubert,fold-wise,T - U+E,0.10026650211635015
+20,hubert,pooled,T - U+E,-0.13860082075455168
+20,hubert,fold-wise,INT - T,0.0
+20,hubert,pooled,INT - T,0.0
+20,hubert,T alpha,max,1000000.0
+20,encoder mean,fold-wise,U,0.10276743679967326
+20,encoder mean,pooled,U,0.10803579749986846
+20,encoder mean,scale ratio,U,0.23408612008295354
+20,encoder mean,fold-wise,U+E,0.2362815881204983
+20,encoder mean,pooled,U+E,0.24307185861710034
+20,encoder mean,scale ratio,U+E,0.2102880057074876
+20,encoder mean,fold-wise,T,0.34601174361876996
+20,encoder mean,pooled,T,0.15697440390424242
+20,encoder mean,scale ratio,T,0.5305041780809565
+20,encoder mean,fold-wise,INT,0.34809478465109633
+20,encoder mean,pooled,INT,0.10865179273144254
+20,encoder mean,scale ratio,INT,0.7692500126770477
+20,encoder mean,fold-wise,INT - U+E,0.11181319653059804
+20,encoder mean,pooled,INT - U+E,-0.1344200658856578
+20,encoder mean,fold-wise,T - U+E,0.10973015549827168
+20,encoder mean,pooled,T - U+E,-0.08609745471285793
+20,encoder mean,fold-wise,INT - T,0.0020830410323263546
+20,encoder mean,pooled,INT - T,-0.04832261117279987
+20,encoder mean,T alpha,max,1000000.0
+21,wavlm,fold-wise,U,0.1608000976001413
+21,wavlm,pooled,U,0.16136380252952673
+21,wavlm,scale ratio,U,0.2005083774647244
+21,wavlm,fold-wise,U+E,0.26714250989725236
+21,wavlm,pooled,U+E,0.27610637231949564
+21,wavlm,scale ratio,U+E,0.2299319755730076
+21,wavlm,fold-wise,T,0.3095938004180997
+21,wavlm,pooled,T,0.2881521434170733
+21,wavlm,scale ratio,T,0.19968631005487386
+21,wavlm,fold-wise,INT,0.3258937127183356
+21,wavlm,pooled,INT,0.30006958162804515
+21,wavlm,scale ratio,INT,0.18789519203197627
+21,wavlm,fold-wise,INT - U+E,0.058751202821083266
+21,wavlm,pooled,INT - U+E,0.023963209308549536
+21,wavlm,fold-wise,T - U+E,0.04245129052084731
+21,wavlm,pooled,T - U+E,0.012045771097577658
+21,wavlm,fold-wise,INT - T,0.01629991230023596
+21,wavlm,pooled,INT - T,0.011917438210971876
+21,wavlm,T alpha,max,1000.0
+21,hubert,fold-wise,U,0.1652879304038258
+21,hubert,pooled,U,0.1695046345836749
+21,hubert,scale ratio,U,0.19667473335728694
+21,hubert,fold-wise,U+E,0.317963651296805
+21,hubert,pooled,U+E,0.3118420470679804
+21,hubert,scale ratio,U+E,0.22807211845979328
+21,hubert,fold-wise,T,0.3386593493676882
+21,hubert,pooled,T,0.2293347406165035
+21,hubert,scale ratio,T,0.3122910962593118
+21,hubert,fold-wise,INT,0.33853665984392606
+21,hubert,pooled,INT,0.2840561469455877
+21,hubert,scale ratio,INT,0.20623017556865472
+21,hubert,fold-wise,INT - U+E,0.020573008547121057
+21,hubert,pooled,INT - U+E,-0.027785900122392706
+21,hubert,fold-wise,T - U+E,0.020695698070883187
+21,hubert,pooled,T - U+E,-0.0825073064514769
+21,hubert,fold-wise,INT - T,-0.00012268952376213166
+21,hubert,pooled,INT - T,0.0547214063290842
+21,hubert,T alpha,max,10000.0
+21,encoder mean,fold-wise,U,0.16304401400198354
+21,encoder mean,pooled,U,0.16543421855660081
+21,encoder mean,scale ratio,U,0.19859155541100568
+21,encoder mean,fold-wise,U+E,0.29255308059702867
+21,encoder mean,pooled,U+E,0.293974209693738
+21,encoder mean,scale ratio,U+E,0.22900204701640042
+21,encoder mean,fold-wise,T,0.324126574892894
+21,encoder mean,pooled,T,0.2587434420167884
+21,encoder mean,scale ratio,T,0.2559887031570928
+21,encoder mean,fold-wise,INT,0.33221518628113084
+21,encoder mean,pooled,INT,0.2920628642868164
+21,encoder mean,scale ratio,INT,0.1970626838003155
+21,encoder mean,fold-wise,INT - U+E,0.03966210568410216
+21,encoder mean,pooled,INT - U+E,-0.001911345406921585
+21,encoder mean,fold-wise,T - U+E,0.03157349429586525
+21,encoder mean,pooled,T - U+E,-0.03523076767694962
+21,encoder mean,fold-wise,INT - T,0.008088611388236914
+21,encoder mean,pooled,INT - T,0.033319422270028036
+21,encoder mean,T alpha,max,5500.0
+22,wavlm,fold-wise,U,0.043135270606146914
+22,wavlm,pooled,U,0.04671741270190913
+22,wavlm,scale ratio,U,0.24622527921587786
+22,wavlm,fold-wise,U+E,0.2466715723897638
+22,wavlm,pooled,U+E,0.2508415898015243
+22,wavlm,scale ratio,U+E,0.2651717407650344
+22,wavlm,fold-wise,T,0.38407032966281635
+22,wavlm,pooled,T,0.2540511957740728
+22,wavlm,scale ratio,T,0.386042523135511
+22,wavlm,fold-wise,INT,0.38065151738475617
+22,wavlm,pooled,INT,0.12985141024702682
+22,wavlm,scale ratio,INT,0.6715587343506324
+22,wavlm,fold-wise,INT - U+E,0.13397994499499233
+22,wavlm,pooled,INT - U+E,-0.12099017955449747
+22,wavlm,fold-wise,T - U+E,0.1373987572730525
+22,wavlm,pooled,T - U+E,0.003209605972548583
+22,wavlm,fold-wise,INT - T,-0.003418812278060193
+22,wavlm,pooled,INT - T,-0.12419978552704604
+22,wavlm,T alpha,max,100000.0
+22,hubert,fold-wise,U,0.06939292637219303
+22,hubert,pooled,U,0.08166002954812335
+22,hubert,scale ratio,U,0.27175048942386404
+22,hubert,fold-wise,U+E,0.21035836806736843
+22,hubert,pooled,U+E,0.22962992489450454
+22,hubert,scale ratio,U+E,0.319883986097773
+22,hubert,fold-wise,T,0.3610351429638905
+22,hubert,pooled,T,0.15833537032381662
+22,hubert,scale ratio,T,0.4236230092036934
+22,hubert,fold-wise,INT,0.35484702611840363
+22,hubert,pooled,INT,0.13004864359587387
+22,hubert,scale ratio,INT,0.4476251564930748
+22,hubert,fold-wise,INT - U+E,0.1444886580510352
+22,hubert,pooled,INT - U+E,-0.09958128129863066
+22,hubert,fold-wise,T - U+E,0.15067677489652206
+22,hubert,pooled,T - U+E,-0.07129455457068792
+22,hubert,fold-wise,INT - T,-0.006188116845486854
+22,hubert,pooled,INT - T,-0.028286726727942742
+22,hubert,T alpha,max,1000000.0
+22,encoder mean,fold-wise,U,0.056264098489169974
+22,encoder mean,pooled,U,0.06418872112501624
+22,encoder mean,scale ratio,U,0.25898788431987096
+22,encoder mean,fold-wise,U+E,0.22851497022856612
+22,encoder mean,pooled,U+E,0.24023575734801444
+22,encoder mean,scale ratio,U+E,0.2925278634314037
+22,encoder mean,fold-wise,T,0.3725527363133534
+22,encoder mean,pooled,T,0.20619328304894471
+22,encoder mean,scale ratio,T,0.4048327661696022
+22,encoder mean,fold-wise,INT,0.3677492717515799
+22,encoder mean,pooled,INT,0.12995002692145036
+22,encoder mean,scale ratio,INT,0.5595919454218536
+22,encoder mean,fold-wise,INT - U+E,0.13923430152301375
+22,encoder mean,pooled,INT - U+E,-0.11028573042656406
+22,encoder mean,fold-wise,T - U+E,0.1440377660847873
+22,encoder mean,pooled,T - U+E,-0.03404247429906967
+22,encoder mean,fold-wise,INT - T,-0.004803464561773524
+22,encoder mean,pooled,INT - T,-0.07624325612749439
+22,encoder mean,T alpha,max,550000.0
+23,wavlm,fold-wise,U,0.1186461834095424
+23,wavlm,pooled,U,0.13102900716187452
+23,wavlm,scale ratio,U,0.2981956468814357
+23,wavlm,fold-wise,U+E,0.29677367018891987
+23,wavlm,pooled,U+E,0.31844112693922494
+23,wavlm,scale ratio,U+E,0.3045011729075833
+23,wavlm,fold-wise,T,0.4325830259876615
+23,wavlm,pooled,T,0.26571423376965947
+23,wavlm,scale ratio,T,0.4274074354870249
+23,wavlm,fold-wise,INT,0.4277615228388278
+23,wavlm,pooled,INT,0.2082846295993073
+23,wavlm,scale ratio,INT,0.5395815182524739
+23,wavlm,fold-wise,INT - U+E,0.13098785264990792
+23,wavlm,pooled,INT - U+E,-0.11015649733991761
+23,wavlm,fold-wise,T - U+E,0.13580935579874162
+23,wavlm,pooled,T - U+E,-0.052726893169565435
+23,wavlm,fold-wise,INT - T,-0.0048215031488337045
+23,wavlm,pooled,INT - T,-0.05742960417035217
+23,wavlm,T alpha,max,100000.0
+23,hubert,fold-wise,U,0.14390514350977368
+23,hubert,pooled,U,0.17240277539611212
+23,hubert,scale ratio,U,0.22864896530763099
+23,hubert,fold-wise,U+E,0.30477869211562564
+23,hubert,pooled,U+E,0.3411265392651395
+23,hubert,scale ratio,U+E,0.3253733012000728
+23,hubert,fold-wise,T,0.41121362874555983
+23,hubert,pooled,T,0.2640478924235269
+23,hubert,scale ratio,T,0.4403761669384099
+23,hubert,fold-wise,INT,0.41121362874555983
+23,hubert,pooled,INT,0.2640478924235269
+23,hubert,scale ratio,INT,0.4403761669384099
+23,hubert,fold-wise,INT - U+E,0.10643493662993415
+23,hubert,pooled,INT - U+E,-0.07707864684161259
+23,hubert,fold-wise,T - U+E,0.10643493662993415
+23,hubert,pooled,T - U+E,-0.07707864684161259
+23,hubert,fold-wise,INT - T,0.0
+23,hubert,pooled,INT - T,0.0
+23,hubert,T alpha,max,100000.0
+23,encoder mean,fold-wise,U,0.13127566345965805
+23,encoder mean,pooled,U,0.15171589127899332
+23,encoder mean,scale ratio,U,0.2634223060945333
+23,encoder mean,fold-wise,U+E,0.3007761811522728
+23,encoder mean,pooled,U+E,0.3297838331021822
+23,encoder mean,scale ratio,U+E,0.31493723705382803
+23,encoder mean,fold-wise,T,0.4218983273666107
+23,encoder mean,pooled,T,0.2648810630965932
+23,encoder mean,scale ratio,T,0.4338918012127174
+23,encoder mean,fold-wise,INT,0.4194875757921938
+23,encoder mean,pooled,INT,0.23616626101141708
+23,encoder mean,scale ratio,INT,0.4899788425954419
+23,encoder mean,fold-wise,INT - U+E,0.11871139463992103
+23,encoder mean,pooled,INT - U+E,-0.0936175720907651
+23,encoder mean,fold-wise,T - U+E,0.1211221462143379
+23,encoder mean,pooled,T - U+E,-0.06490277000558901
+23,encoder mean,fold-wise,INT - T,-0.0024107515744168522
+23,encoder mean,pooled,INT - T,-0.028714802085176086
+23,encoder mean,T alpha,max,100000.0
+24,wavlm,fold-wise,U,0.1260223153490797
+24,wavlm,pooled,U,0.13120763924941495
+24,wavlm,scale ratio,U,0.26456150386172744
+24,wavlm,fold-wise,U+E,0.3233083514416552
+24,wavlm,pooled,U+E,0.32185564181442633
+24,wavlm,scale ratio,U+E,0.2697309579651342
+24,wavlm,fold-wise,T,0.40981720080017864
+24,wavlm,pooled,T,0.18816117387886314
+24,wavlm,scale ratio,T,0.4700432616782072
+24,wavlm,fold-wise,INT,0.40981720080017864
+24,wavlm,pooled,INT,0.18816117387886314
+24,wavlm,scale ratio,INT,0.4700432616782072
+24,wavlm,fold-wise,INT - U+E,0.08650884935852343
+24,wavlm,pooled,INT - U+E,-0.1336944679355632
+24,wavlm,fold-wise,T - U+E,0.08650884935852343
+24,wavlm,pooled,T - U+E,-0.1336944679355632
+24,wavlm,fold-wise,INT - T,0.0
+24,wavlm,pooled,INT - T,0.0
+24,wavlm,T alpha,max,100000.0
+24,hubert,fold-wise,U,0.08253212521469845
+24,hubert,pooled,U,0.08822754097393311
+24,hubert,scale ratio,U,0.3482970094044561
+24,hubert,fold-wise,U+E,0.2766153079313301
+24,hubert,pooled,U+E,0.2546630007277535
+24,hubert,scale ratio,U+E,0.41289773984393185
+24,hubert,fold-wise,T,0.36730073566558014
+24,hubert,pooled,T,-0.028542644081708316
+24,hubert,scale ratio,T,3.574035426395441
+24,hubert,fold-wise,INT,0.365885347079709
+24,hubert,pooled,INT,-0.028394241681216223
+24,hubert,scale ratio,INT,3.432144111580148
+24,hubert,fold-wise,INT - U+E,0.08927003914837889
+24,hubert,pooled,INT - U+E,-0.28305724240896973
+24,hubert,fold-wise,T - U+E,0.09068542773425005
+24,hubert,pooled,T - U+E,-0.2832056448094618
+24,hubert,fold-wise,INT - T,-0.0014153885858711605
+24,hubert,pooled,INT - T,0.00014840240049209438
+24,hubert,T alpha,max,1000000.0
+24,encoder mean,fold-wise,U,0.10427722028188907
+24,encoder mean,pooled,U,0.10971759011167403
+24,encoder mean,scale ratio,U,0.3064292566330918
+24,encoder mean,fold-wise,U+E,0.29996182968649265
+24,encoder mean,pooled,U+E,0.2882593212710899
+24,encoder mean,scale ratio,U+E,0.34131434890453305
+24,encoder mean,fold-wise,T,0.3885589682328794
+24,encoder mean,pooled,T,0.07980926489857741
+24,encoder mean,scale ratio,T,2.0220393440368243
+24,encoder mean,fold-wise,INT,0.3878512739399438
+24,encoder mean,pooled,INT,0.07988346609882346
+24,encoder mean,scale ratio,INT,1.9510936866291775
+24,encoder mean,fold-wise,INT - U+E,0.08788944425345116
+24,encoder mean,pooled,INT - U+E,-0.20837585517226648
+24,encoder mean,fold-wise,T - U+E,0.08859713854638673
+24,encoder mean,pooled,T - U+E,-0.20845005637251252
+24,encoder mean,fold-wise,INT - T,-0.0007076942929355802
+24,encoder mean,pooled,INT - T,7.420120024604719e-05
+24,encoder mean,T alpha,max,550000.0

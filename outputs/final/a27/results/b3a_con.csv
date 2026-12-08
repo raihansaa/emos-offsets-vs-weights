@@ -1,0 +1,13 @@
+partition,statistic,who,contrast,observed,lo95,hi95,frac_positive,valid_reps
+evaluation,R_target on the covered subset (unadjusted),wavlm,INT - U+E,0.35488411668875675,0.11529323022573829,0.4500615059991067,1.0,4000
+evaluation,R_target on the covered subset (unadjusted),hubert,INT - U+E,0.3517767868588527,0.10146680958062926,0.44459105522009323,1.0,4000
+evaluation,R_target on the covered subset (unadjusted),encoder mean,INT - U+E,0.35333045177380473,0.11635127386305186,0.4459770378222874,1.0,4000
+evaluation,"difference in partial Spearman, prior held fixed",wavlm,INT - U+E,0.3140726604273613,0.04620800959435349,0.4081349196626554,0.9985,4000
+evaluation,"difference in partial Spearman, prior held fixed",hubert,INT - U+E,0.31050038903679333,0.05234090122382605,0.4030521979660985,0.9985,4000
+evaluation,"difference in partial Spearman, prior held fixed",encoder mean,INT - U+E,0.3122865247320773,0.05439581378175111,0.4037832025610116,0.99975,4000
+development,R_target on the covered subset (unadjusted),wavlm,INT - U+E,0.20566868954999168,0.15068797055953445,0.30364021750972664,1.0,4000
+development,R_target on the covered subset (unadjusted),hubert,INT - U+E,0.23874347587175393,0.16342419792852636,0.31145928710188403,1.0,4000
+development,R_target on the covered subset (unadjusted),encoder mean,INT - U+E,0.2222060827108728,0.16266266105976446,0.30170887230336324,1.0,4000
+development,"difference in partial Spearman, prior held fixed",wavlm,INT - U+E,0.17704019363643136,0.09818255132312338,0.2644305807176173,0.99975,4000
+development,"difference in partial Spearman, prior held fixed",hubert,INT - U+E,0.20905998288780003,0.10124306582052149,0.2719868383879804,0.9995,4000
+development,"difference in partial Spearman, prior held fixed",encoder mean,INT - U+E,0.1930500882621157,0.10655590073151948,0.26331004238954975,1.0,4000

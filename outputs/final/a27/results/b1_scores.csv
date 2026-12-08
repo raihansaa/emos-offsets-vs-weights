@@ -1,0 +1,37 @@
+partition,subset,encoder,model,R_target
+evaluation,all unseen systems,wavlm,U+E,0.0930280147014085
+evaluation,all unseen systems,wavlm,T,0.5310515567528317
+evaluation,all unseen systems,wavlm,INT,0.5362814618805941
+evaluation,all unseen systems,hubert,U+E,0.08353888110632443
+evaluation,all unseen systems,hubert,T,0.5310806956587981
+evaluation,all unseen systems,hubert,INT,0.5333149128442026
+evaluation,sys010 alone,wavlm,U+E,0.09640772092804066
+evaluation,sys010 alone,wavlm,T,0.5541598120054191
+evaluation,sys010 alone,wavlm,INT,0.558472143538102
+evaluation,sys010 alone,hubert,U+E,0.09714737026454512
+evaluation,sys010 alone,hubert,T,0.5434588265222908
+evaluation,sys010 alone,hubert,INT,0.5447229264919777
+evaluation,other unseen systems,wavlm,U+E,0.11702999913676648
+evaluation,other unseen systems,wavlm,T,0.10096919746519085
+evaluation,other unseen systems,wavlm,INT,0.09357162713004936
+evaluation,other unseen systems,hubert,U+E,0.18200423416002254
+evaluation,other unseen systems,hubert,T,0.2370823094576542
+evaluation,other unseen systems,hubert,INT,0.24620379736352188
+development,all unseen systems,wavlm,U+E,0.03063149349418822
+development,all unseen systems,wavlm,T,0.22695660972117096
+development,all unseen systems,wavlm,INT,0.2250304634305496
+development,all unseen systems,hubert,U+E,-0.016556572018145255
+development,all unseen systems,hubert,T,0.23129747900433922
+development,all unseen systems,hubert,INT,0.23133920077768746
+development,sys012 alone,wavlm,U+E,0.020614337349241264
+development,sys012 alone,wavlm,T,0.21108697814018554
+development,sys012 alone,wavlm,INT,0.20953274387463186
+development,sys012 alone,hubert,U+E,-0.013899522038697437
+development,sys012 alone,hubert,T,0.21020428097113525
+development,sys012 alone,hubert,INT,0.20896978758134543
+development,other unseen systems,wavlm,U+E,-0.1405244015789847
+development,other unseen systems,wavlm,T,0.18644125750556867
+development,other unseen systems,wavlm,INT,0.23170593227102357
+development,other unseen systems,hubert,U+E,-0.09222171836675114
+development,other unseen systems,hubert,T,0.3109748374502863
+development,other unseen systems,hubert,INT,0.3453423080044699

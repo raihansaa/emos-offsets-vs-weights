@@ -1,0 +1,23 @@
+quantity,contrast,observed_full,display_3dp,lo95,hi95,excludes_zero,frac_positive,valid_reps,source
+"evaluation, all 14 systems",encoder mean: INT - U+E,0.3482547568131173,+0.348,0.0948781673914355,0.445399247252494,True,1.0,4000,outputs/tds/phase2/contrasts.csv:44
+"evaluation, WavLM",wavlm: INT - U+E,0.341377245447134,+0.341,0.0645524689164611,0.4440801203858067,True,0.9985,4000,outputs/tds/phase2/contrasts.csv:28
+"evaluation, HuBERT",hubert: INT - U+E,0.3551322681791006,+0.355,0.1122752566668545,0.4490725258086346,True,1.0,4000,outputs/tds/phase2/contrasts.csv:36
+"evaluation, without sys010",encoder mean: INT - U+E,0.1458654542083175,+0.146,0.0707176990885312,0.2590347626929832,True,0.99925,4000,outputs/tds/phase2/contrasts.csv:92
+"development, all 13 systems",encoder mean: INT - U+E,0.2307712265418213,+0.231,0.1782498073086708,0.3196852381049292,True,1.0,4000,outputs/final/a26/contrasts.csv:8
+"development, WavLM",wavlm: INT - U+E,0.2077692275760033,+0.208,0.158206030712232,0.3259490852347607,True,1.0,4000,outputs/final/a26/contrasts.csv:2
+"development, HuBERT",hubert: INT - U+E,0.2537732255076394,+0.254,0.1882799206659529,0.3290559040867702,True,1.0,4000,outputs/final/a26/contrasts.csv:5
+"development, without sys012",encoder mean: INT - U+E,0.2356287654672568,+0.236,0.1741238073270823,0.342641686034047,True,1.0,4000,outputs/final/a26/contrasts.csv:17
+"evaluation, INT - T",encoder mean: INT - T,0.0020848677680683,+0.002,-0.0051172778142335,0.0051726791344315,False,0.7455,4000,outputs/tds/phase2/contrasts.csv:45
+"development, INT - T",encoder mean: INT - T,-0.001152929801759,-0.001,-0.0030477390020079,0.0091175209873964,False,0.386,4000,outputs/final/a26/contrasts.csv:10
+"evaluation, T - (U+E)",encoder mean: T - U+E,0.346169889045049,+0.346,0.0988209715937384,0.44166029675802,True,1.0,4000,outputs/tds/phase2/contrasts.csv:43
+"development, T - (U+E)",encoder mean: T - U+E,0.2319241563435803,+0.232,0.1785504009038275,0.3149707338176206,True,1.0,4000,outputs/final/a26/contrasts.csv:9
+"evaluation, macro system x emotion",encoder mean: INT - U+E,0.3037499280730916,+0.304,0.2090830328703834,0.3751321714429642,True,1.0,4000,outputs/tds/phase2/contrasts.csv:20
+"development, macro system x emotion",INT - U+E,0.3343343547545454,+0.334,0.2489217821968737,0.4131607911464889,True,1.0,4000,outputs/final/a27/results/b2_con.csv:88
+"RAVDESS, inside actor-held-out folds",INT - U+E,0.1117048989998277,+0.112,0.0422565893132479,0.1510581089522926,True,0.9955,4000,outputs/tds/phase5/contrasts.csv:4
+"CREMA-D, inside actor-held-out folds",INT - U+E,0.1663986713712265,+0.166,0.1458806769188086,0.1871367009372639,True,1.0,4000,outputs/tds/phase5/contrasts.csv:148
+"RAVDESS, pooled across folds",INT - U+E,-0.2026204304100552,-0.203,-0.2842363053236368,-0.0981762789449264,True,0.0,4000,outputs/tds/phase5/contrasts.csv:76
+"RAVDESS, after actor centring",INT - U+E,0.0381225132655761,+0.038,0.0020997790463142,0.0787385568709449,True,0.98225,4000,outputs/final/results/r1_within.csv:12
+"CREMA-D, after actor centring",INT - U+E,0.1675760758191063,+0.168,0.1469414231612792,0.1890017483127261,True,1.0,4000,outputs/final/results/r1_within.csv:26
+"VoiceMOS evaluation, T - REC-L",T - REC-L,0.0146961326123196,+0.015,-0.0152425938584907,0.1031953784407835,False,0.831,4000,outputs/final/results/a25_scores.csv:20
+"RAVDESS, T - REC-L (inside folds)",T - REC-L,-0.1005261397077729,-0.101,-0.1737150446304469,-0.0127436433239402,True,0.01075,4000,outputs/final/results/a25_scores.csv:160
+"CREMA-D, T - REC-L (inside folds)",T - REC-L,-0.0464030309031491,-0.046,-0.0595009795480564,-0.0333979228016084,True,0.0,4000,outputs/final/results/a25_scores.csv:232

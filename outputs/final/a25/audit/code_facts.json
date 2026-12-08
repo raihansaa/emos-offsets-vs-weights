@@ -1,0 +1,67 @@
+{
+  "functions": {
+    "tds_external.fold_boot": {
+      "line": 747,
+      "length": 20
+    },
+    "tds_external.actor_boot": {
+      "line": 684,
+      "length": 15
+    },
+    "tds_external.per_group": {
+      "line": 668,
+      "length": 14
+    },
+    "tds_external.fold_mean": {
+      "line": 779,
+      "length": 4
+    },
+    "tds_external.fold_paired": {
+      "line": 785,
+      "length": 4
+    },
+    "tds_external.by_fold": {
+      "line": 769,
+      "length": 8
+    },
+    "tds_phase1.boot": {
+      "line": 473,
+      "length": 21
+    },
+    "tds_phase1.grouped": {
+      "line": 449,
+      "length": 14
+    },
+    "tds_phase2.train_frame": {
+      "line": 104,
+      "length": 5
+    },
+    "tds_a23.rec_fit": {
+      "line": 393,
+      "length": 13
+    },
+    "tds_a23.predict_rec": {
+      "line": 408,
+      "length": 54
+    },
+    "tds_a23.fold_resamples": {
+      "line": 190,
+      "length": 8
+    },
+    "tds_a23.vm_resamples": {
+      "line": 177,
+      "length": 11
+    }
+  },
+  "constants": {
+    "tds_external.REPS": 4000,
+    "tds_external.BOOT_SEED": 0,
+    "tds_external.FOLD_MIN_N": 10,
+    "tds_external.EMO_MIN_N": 30,
+    "tds_external.MIN_DISTINCT": 5,
+    "tds_phase1.REPS": 4000,
+    "tds_phase2.BOOT_SEED": 0,
+    "tds_a23.REPS": 4000,
+    "tds_a23.SEED": 0
+  }
+}

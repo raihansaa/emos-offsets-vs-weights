@@ -1,0 +1,103 @@
+subset,metric,encoder,model,value
+all systems,macro-cell SRCC,emotion2vec+,zero-shot target posterior,0.20566573429726454
+all systems,R_target,emotion2vec+,zero-shot target posterior,0.4176874551639661
+all systems,pooled SRCC,emotion2vec+,zero-shot target posterior,0.43612720157734175
+all systems,macro-cell SRCC,wavlm,U,0.15467891782440313
+all systems,macro-cell SRCC,wavlm,U+E,0.1402262368527162
+all systems,macro-cell SRCC,wavlm,T,0.43249380733257964
+all systems,macro-cell SRCC,wavlm,INT,0.4348454326438637
+all systems,macro-cell SRCC,wavlm,NL-U,0.1670650845908277
+all systems,macro-cell SRCC,wavlm,NL-(U+E),0.14204827620905824
+all systems,macro-cell SRCC,wavlm,NL-T,0.24700401086595525
+all systems,macro-cell SRCC,wavlm,NL-INT,0.20655480708776142
+all systems,macro-cell SRCC,hubert,U,0.12253746524687131
+all systems,macro-cell SRCC,hubert,U+E,0.12009691469923188
+all systems,macro-cell SRCC,hubert,T,0.4319419052702115
+all systems,macro-cell SRCC,hubert,INT,0.43297757505426754
+all systems,macro-cell SRCC,hubert,NL-U,0.14978247461499344
+all systems,macro-cell SRCC,hubert,NL-(U+E),0.1439939779405494
+all systems,macro-cell SRCC,hubert,NL-T,0.25493023629585404
+all systems,macro-cell SRCC,hubert,NL-INT,0.20284790198418154
+all systems,R_target,wavlm,U,0.34108883504509363
+all systems,R_target,wavlm,U+E,0.30480330139464956
+all systems,R_target,wavlm,T,0.6434115073889874
+all systems,R_target,wavlm,INT,0.6461805468417836
+all systems,R_target,wavlm,NL-U,0.3634780125962581
+all systems,R_target,wavlm,NL-(U+E),0.29975224527597016
+all systems,R_target,wavlm,NL-T,0.41882212212388037
+all systems,R_target,wavlm,NL-INT,0.3603304741590942
+all systems,R_target,hubert,U,0.31424071664409536
+all systems,R_target,hubert,U+E,0.29151783044963425
+all systems,R_target,hubert,T,0.6452494025453944
+all systems,R_target,hubert,INT,0.6466500986287349
+all systems,R_target,hubert,NL-U,0.3305874598006927
+all systems,R_target,hubert,NL-(U+E),0.2921409056381218
+all systems,R_target,hubert,NL-T,0.40683250024368045
+all systems,R_target,hubert,NL-INT,0.3447294065771448
+all systems,pooled SRCC,wavlm,U,0.34556261903020674
+all systems,pooled SRCC,wavlm,U+E,0.2982678258331426
+all systems,pooled SRCC,wavlm,T,0.6631477823184169
+all systems,pooled SRCC,wavlm,INT,0.6648879577184467
+all systems,pooled SRCC,wavlm,NL-U,0.37443063189991205
+all systems,pooled SRCC,wavlm,NL-(U+E),0.350586119282621
+all systems,pooled SRCC,wavlm,NL-T,0.4695416607995238
+all systems,pooled SRCC,wavlm,NL-INT,0.4080236449766888
+all systems,pooled SRCC,hubert,U,0.31638462099800957
+all systems,pooled SRCC,hubert,U+E,0.09092663836321231
+all systems,pooled SRCC,hubert,T,0.654626226968962
+all systems,pooled SRCC,hubert,INT,0.6562178133848047
+all systems,pooled SRCC,hubert,NL-U,0.3327425390476044
+all systems,pooled SRCC,hubert,NL-(U+E),0.33075961303575074
+all systems,pooled SRCC,hubert,NL-T,0.4362040571744265
+all systems,pooled SRCC,hubert,NL-INT,0.38186718979633605
+no sys010,macro-cell SRCC,emotion2vec+,zero-shot target posterior,0.1931684974342514
+no sys010,R_target,emotion2vec+,zero-shot target posterior,0.48436827600770255
+no sys010,pooled SRCC,emotion2vec+,zero-shot target posterior,0.4919218763465145
+no sys010,macro-cell SRCC,wavlm,U,0.16261728415483132
+no sys010,macro-cell SRCC,wavlm,U+E,0.14570355134330068
+no sys010,macro-cell SRCC,wavlm,T,0.41728555674847484
+no sys010,macro-cell SRCC,wavlm,INT,0.4193920937820839
+no sys010,macro-cell SRCC,wavlm,NL-U,0.16929706469362812
+no sys010,macro-cell SRCC,wavlm,NL-(U+E),0.14534826748412705
+no sys010,macro-cell SRCC,wavlm,NL-T,0.24415411679881274
+no sys010,macro-cell SRCC,wavlm,NL-INT,0.2072814403508619
+no sys010,macro-cell SRCC,hubert,U,0.1259411914746485
+no sys010,macro-cell SRCC,hubert,U+E,0.12296560775356775
+no sys010,macro-cell SRCC,hubert,T,0.4180022901137016
+no sys010,macro-cell SRCC,hubert,INT,0.4190094061245538
+no sys010,macro-cell SRCC,hubert,NL-U,0.15351162167248017
+no sys010,macro-cell SRCC,hubert,NL-(U+E),0.1472322322635929
+no sys010,macro-cell SRCC,hubert,NL-T,0.25756152465230375
+no sys010,macro-cell SRCC,hubert,NL-INT,0.2047998567111617
+no sys010,R_target,wavlm,U,0.532710771509658
+no sys010,R_target,wavlm,U+E,0.5125853504631502
+no sys010,R_target,wavlm,T,0.648885951476206
+no sys010,R_target,wavlm,INT,0.6473093560810778
+no sys010,R_target,wavlm,NL-U,0.5388274329979778
+no sys010,R_target,wavlm,NL-(U+E),0.511308560218753
+no sys010,R_target,wavlm,NL-T,0.5794757518527314
+no sys010,R_target,wavlm,NL-INT,0.5481391860468313
+no sys010,R_target,hubert,U,0.5196094194541974
+no sys010,R_target,hubert,U+E,0.5140221635048505
+no sys010,R_target,hubert,T,0.6717080607501581
+no sys010,R_target,hubert,INT,0.6710290663035583
+no sys010,R_target,hubert,NL-U,0.5411842382659839
+no sys010,R_target,hubert,NL-(U+E),0.518231760714843
+no sys010,R_target,hubert,NL-T,0.5898566132822399
+no sys010,R_target,hubert,NL-INT,0.549363205198688
+no sys010,pooled SRCC,wavlm,U,0.5582267995737968
+no sys010,pooled SRCC,wavlm,U+E,0.5547334318136803
+no sys010,pooled SRCC,wavlm,T,0.7344492837224292
+no sys010,pooled SRCC,wavlm,INT,0.7338697967380029
+no sys010,pooled SRCC,wavlm,NL-U,0.5648797380240376
+no sys010,pooled SRCC,wavlm,NL-(U+E),0.5968072526553823
+no sys010,pooled SRCC,wavlm,NL-T,0.6626064560671819
+no sys010,pooled SRCC,wavlm,NL-INT,0.6325474401942051
+no sys010,pooled SRCC,hubert,U,0.5077934023288252
+no sys010,pooled SRCC,hubert,U+E,0.230352985885648
+no sys010,pooled SRCC,hubert,T,0.747045478102563
+no sys010,pooled SRCC,hubert,INT,0.7462975056178236
+no sys010,pooled SRCC,hubert,NL-U,0.5293107488414036
+no sys010,pooled SRCC,hubert,NL-(U+E),0.5774113883036235
+no sys010,pooled SRCC,hubert,NL-T,0.6541169448667143
+no sys010,pooled SRCC,hubert,NL-INT,0.6139733534809118

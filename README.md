@@ -33,16 +33,18 @@ pooled across folds, the RAVDESS difference was −0.203 (0.047).
 
 ## What this repository holds
 
-- `src/`: the analysis code. From A22 on, the SHA-256 of each analysis's inputs, code included, went into a table
-  appended to the amendment log before scoring, and its scorer refused to run if any of those files had changed. The
-  git tag `as-run` holds the files as they ran: there, every file that such a table lists has its recorded hash.
+- `src/`: the analysis code. From A22 on, the SHA-256 of each analysis's inputs, code included, went into a hash
+  table before scoring (the `HASHES*.md` files in `outputs/`), and its scorer refused to run if any of those files had
+  changed. The git tag `as-run` holds the code as it ran: there, every file that such a table lists has its recorded
+  hash.
   Later commits only shorten comments and docstrings in the Python files; `git diff as-run -- '*.py'` shows every
   change. One file is new: `src/make_rows.py` writes the two VoiceMOS row tables without the challenge models (see
   `docs/PIPELINE.md`).
-- `voicemos_spl_plan_amendments.md`: the amendment log. Each analysis, from A20 to A28 and the additions to A28, was
-  entered there and frozen before its outcome was computed. Its outcome follows the entry, and from A22 on so does the
-  hash table of its inputs. The letter labels as post hoc every analysis specified after the primary results had been
-  scored. Some entries cite sections of the internal study plan, which is not included.
+- Protocols: each analysis, from A20 to A28 and the additions to A28, was written down before its outcome was
+  computed, and each protocol states the date it was recorded (`outputs/tds/protocols/`, `outputs/final/`, and
+  `outputs/revision/a28/` for A28 and its additions). The letter labels as post hoc every analysis specified after the
+  primary results had been scored. Some protocols cite sections of an internal study plan and an internal amendment
+  log, which are not included.
 - `outputs/`: the frozen protocols, hash tables and results records of each analysis; the aggregate results
   (contrasts, scores, training-fold selection tables, archived intervals); the bootstrap replicate arrays; and the
   letter's generated tables and figures.
@@ -77,7 +79,7 @@ shows no change after them.
 | Fig. 1, with per-emotion SDs and sample counts | `outputs/revision/letter/figures/fig2_per_emotion_panels.pdf`; `outputs/revision/a28/addition3/results/per_emotion.csv` |
 | Fig. 2, with per-cell SDs, 95% percentile intervals and sample counts | `outputs/revision/letter/figures/fig_swap_matrix.pdf`; `outputs/revision/a28/addition9/results/swap_cells.csv` |
 | encoder-specific estimates | `outputs/revision/a28/results/bootstrap_sd.csv` |
-| grids and selected penalties | the A21, A22 and A25 entries and A28 addition 7 in the amendment log; every selected setting with its source in `outputs/revision/freeze/selected_settings.csv`; the training-fold score of every grid point in `outputs/tds/phase2/linear_selection.csv` (VoiceMOS), `outputs/tds/phase4/selection/` (acted corpora), `outputs/final/a25/selection/` (eGeMAPSv02) and `outputs/revision/a28/addition7/preds/` (REC-L with its regularization chosen by R_target) |
+| grids and selected penalties | the A21, A22 and A25 protocols and A28 addition 7 (`outputs/tds/protocols/`, `outputs/final/A25_protocol.md`, `outputs/revision/a28/A28_addition7.md`); every selected setting with its source in `outputs/revision/freeze/selected_settings.csv`; the training-fold score of every grid point in `outputs/tds/phase2/linear_selection.csv` (VoiceMOS), `outputs/tds/phase4/selection/` (acted corpora), `outputs/final/a25/selection/` (eGeMAPSv02) and `outputs/revision/a28/addition7/preds/` (REC-L with its regularization chosen by R_target) |
 | eGeMAPSv02 extraction settings | `outputs/final/a25/feats/egemaps_meta.json`, `outputs/revision/a28/addition4/feats/egemaps_dev_meta.json` |
 | the archived 95% percentile intervals, including that of the prespecified VoiceMOS rule | `outputs/revision/results/archived_95pct_CIs.csv` |
 | the within-emotion spread of the predictions, such as HuBERT's U+E | `outputs/revision/freeze/prediction_scale.csv` |
@@ -104,7 +106,6 @@ the exact bytes.
 
 ## License and citation
 
-[LICENSE: choose a license for the code and add it as `LICENSE` before publishing.] The datasets keep their own terms
-(`docs/DATA.md`).
+The code is released under the MIT License (`LICENSE`). The datasets keep their own terms (`docs/DATA.md`).
 
-[CITATION: added once the letter is published.]
+Citation details will be added once the letter is published.

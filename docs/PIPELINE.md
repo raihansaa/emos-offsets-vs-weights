@@ -131,7 +131,10 @@ so they run after those.
 ## Scoring again
 
 Check out the `as-run` tag first (`git checkout as-run`): the scorers compare their inputs, their own code included,
-with the SHA-256 values in the amendment log, and later commits shortened the comments in the code.
+with the SHA-256 values recorded before scoring, and later commits shortened the comments in the code. The scripts
+also keep an amendment log, `voicemos_spl_plan_amendments.md` at the repository root, which is not included: create
+it as an empty file before a `freeze`, `hash` or `score` step, since those steps append their entries and hash tables
+to it and look for them there.
 
 The scorers enforce the record: each was meant to run once, on inputs whose SHA-256 stands in a table in the amendment
 log. In this copy they refuse to score, because their outcomes are already here. To rerun an analysis on your own copy

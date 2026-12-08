@@ -1,8 +1,8 @@
 # Data
 
 None of the data below is in this repository. Put each item at the path shown, relative to the repository root, where
-the scripts look for it. The SHA-256 values are those of our copies, the ones the analyses read; where the amendment
-log or a hash table recorded a value, ours still matches it.
+the scripts look for it. The SHA-256 values are those of our copies, the ones the analyses read; where a hash table
+recorded a value, ours still matches it.
 
 ## VoiceMOS Challenge 2026, Track 2
 
